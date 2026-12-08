@@ -490,7 +490,7 @@
     {
       "id": "NAV-012",
       "version": 2,
-      "objective": "FL-NAV-03",
+      "objective": "FL-NAV-01",
       "difficulty": 2,
       "cognitive": "apply",
       "type": "single",
