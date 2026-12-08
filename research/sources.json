@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-08",
+  "sources": [
+    {
+      "id": "IL-WORKFLOW",
+      "title": "FL Studio manual: How to use FL Studio",
+      "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_workflow.htm",
+      "publisher": "Image-Line",
+      "checkedAt": "2026-12-08",
+      "status": "text-reviewed",
+      "use": "Window relationships, pattern and song workflow; official labelled interface image.",
+      "verifiedClaims": [
+        "Channel Rack, Piano roll, Playlist and Mixer have distinct jobs.",
+        "Traditional workflow does not impose one-to-one channel/lane/insert routing."
+      ],
+      "rights": "Link only. No vendor screenshot or text reproduction. Original explanation and exercises."
+    },
+    {
+      "id": "IL-SHORTCUTS",
+      "title": "FL Studio manual: keyboard and mouse shortcuts",
+      "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm",
+      "publisher": "Image-Line",
+      "checkedAt": "2026-12-08",
+      "status": "text-reviewed",
+      "use": "Window shortcuts and focus-sensitive commands.",
+      "verifiedClaims": [
+        "F5 Playlist; F6 Channel Rack; F7 Piano roll; F9 Mixer.",
+        "Ctrl/Cmd+L context differs between Channel Rack and Mixer."
+      ],
+      "rights": "Link only. No vendor screenshot or text reproduction. Original explanation and exercises."
+    },
+    {
+      "id": "IL-MIXER",
+      "title": "FL Studio manual: Mixer functions",
+      "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm",
+      "publisher": "Image-Line",
+      "checkedAt": "2026-12-08",
+      "status": "text-reviewed",
+      "use": "Routing, effect placement and actual track assignment.",
+      "verifiedClaims": [
+        "Source channels route to mixer tracks.",
+        "Master normally receives the summed mix; shared insert effects process shared input."
+      ],
+      "rights": "Link only. No vendor screenshot or text reproduction. Original explanation and exercises."
+    },
+    {
+      "id": "IL-EQ2",
+      "title": "FL Studio manual: Fruity Parametric EQ 2",
+      "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Parametric%20EQ%202.htm",
+      "publisher": "Image-Line",
+      "checkedAt": "2026-12-08",
+      "status": "text-reviewed",
+      "use": "Bell, shelf, pass filters and bandwidth controls; linked actual UI.",
+      "verifiedClaims": [
+        "Bands expose shape, frequency and width.",
+        "Low-pass reduces high frequencies; high-pass reduces low frequencies."
+      ],
+      "rights": "Link only. No vendor screenshot or text reproduction. Original explanation and exercises."
+    },
+    {
+      "id": "IL-LEVELS",
+      "title": "FL Studio manual: Levels, mixing and clipping",
+      "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_levelsandmixing.htm",
+      "publisher": "Image-Line",
+      "checkedAt": "2026-12-08",
+      "status": "text-reviewed",
+      "use": "Distinguish monitoring from internal mix/export level.",
+      "verifiedClaims": [
+        "Monitor volume does not alter rendered mix levels.",
+        "Meter readings and final output path must be interpreted at their actual signal location."
+      ],
+      "rights": "Link only. No vendor screenshot or text reproduction. Original explanation and exercises."
+    },
+    {
+      "id": "IL-PIANOROLL",
+      "title": "FL Studio manual: Piano roll",
+      "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm",
+      "publisher": "Image-Line",
+      "checkedAt": "2026-12-08",
+      "status": "text-reviewed",
+      "use": "Note editing and time/pitch axes.",
+      "verifiedClaims": [
+        "Piano roll sends note data to instruments.",
+        "Horizontal placement is time; vertical placement is pitch."
+      ],
+      "rights": "Link only. No vendor screenshot or text reproduction. Original explanation and exercises."
+    },
+    {
+      "id": "OMT-SCALES",
+      "title": "Open Music Theory: Scales and scale degrees",
+      "url": "https://openmusictheory.github.io/scales.html",
+      "publisher": "Open Music Theory",
+      "checkedAt": "2026-12-08",
+      "status": "text-reviewed",
+      "use": "Natural-minor intervals and relative scale positions.",
+      "verifiedClaims": [
+        "Scale degrees identify positions within a scale.",
+        "Natural minor uses W H W W H W W."
+      ],
+      "rights": "Linked open textbook. No figures copied; original diagrams/exercises used."
+    },
+    {
+      "id": "OMT-TRIADS",
+      "title": "Open Music Theory: Triads and seventh chords",
+      "url": "https://openmusictheory.github.io/triads.html",
+      "publisher": "Open Music Theory",
+      "checkedAt": "2026-12-08",
+      "status": "text-reviewed",
+      "use": "Root/third/fifth and case-sensitive Roman numeral conventions.",
+      "verifiedClaims": [
+        "Major/minor quality depends on interval content.",
+        "Roman numerals can express root degree and chord quality."
+      ],
+      "rights": "Linked open textbook. No figures copied; original diagrams/exercises used."
+    }
+  ],
+  "method": "Live primary-source text review via web retrieval; official workflow page also visually inspected in browser. Original examples independently calculated. No claim of local FL runtime verification."
+}

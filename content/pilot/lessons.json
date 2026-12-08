@@ -125,7 +125,20 @@
         "IL-MIXER"
       ],
       "activity": "navigation",
-      "assessmentIds": [],
+      "assessmentIds": [
+        "NAV-001",
+        "NAV-002",
+        "NAV-003",
+        "NAV-004",
+        "NAV-005",
+        "NAV-006",
+        "NAV-007",
+        "NAV-008",
+        "NAV-009",
+        "NAV-010",
+        "NAV-011",
+        "NAV-012"
+      ],
       "mediaStatus": "text-and-original-diagram-fallback",
       "reviewStatus": "author-checked-peer-review-pending"
     },
@@ -255,7 +268,20 @@
         "IL-PIANOROLL"
       ],
       "activity": "chords",
-      "assessmentIds": [],
+      "assessmentIds": [
+        "HARM-001",
+        "HARM-002",
+        "HARM-003",
+        "HARM-004",
+        "HARM-005",
+        "HARM-006",
+        "HARM-007",
+        "HARM-008",
+        "HARM-009",
+        "HARM-010",
+        "HARM-011",
+        "HARM-012"
+      ],
       "mediaStatus": "text-and-original-diagram-fallback",
       "reviewStatus": "author-checked-peer-review-pending"
     },
@@ -391,7 +417,20 @@
         "IL-LEVELS"
       ],
       "activity": "eq",
-      "assessmentIds": [],
+      "assessmentIds": [
+        "EQ-001",
+        "EQ-002",
+        "EQ-003",
+        "EQ-004",
+        "EQ-005",
+        "EQ-006",
+        "EQ-007",
+        "EQ-008",
+        "EQ-009",
+        "EQ-010",
+        "EQ-011",
+        "EQ-012"
+      ],
       "mediaStatus": "text-and-original-diagram-fallback",
       "reviewStatus": "author-checked-peer-review-pending"
     }
