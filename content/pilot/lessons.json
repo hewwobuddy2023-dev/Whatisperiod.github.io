@@ -125,9 +125,28 @@
         "IL-MIXER"
       ],
       "activity": "navigation",
-      "assessmentIds": [],
+      "assessmentIds": [
+        "NAV-001",
+        "NAV-002",
+        "NAV-003",
+        "NAV-004",
+        "NAV-005",
+        "NAV-006",
+        "NAV-007",
+        "NAV-008",
+        "NAV-009",
+        "NAV-010",
+        "NAV-011",
+        "NAV-012"
+      ],
       "mediaStatus": "text-and-original-diagram-fallback",
-      "reviewStatus": "author-checked-peer-review-pending"
+      "reviewStatus": "author-checked-peer-review-pending",
+      "officialFigure": {
+        "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/img_shot/basics_interface.png",
+        "title": "FL Studio workspace",
+        "prompt": "Find the Playlist timeline, a Channel Rack instrument, and the Mixer. Notice that a timeline lane and an insert are distinct.",
+        "publisher": "Image-Line"
+      }
     },
     {
       "id": "minor-1767",
@@ -255,9 +274,28 @@
         "IL-PIANOROLL"
       ],
       "activity": "chords",
-      "assessmentIds": [],
+      "assessmentIds": [
+        "HARM-001",
+        "HARM-002",
+        "HARM-003",
+        "HARM-004",
+        "HARM-005",
+        "HARM-006",
+        "HARM-007",
+        "HARM-008",
+        "HARM-009",
+        "HARM-010",
+        "HARM-011",
+        "HARM-012"
+      ],
       "mediaStatus": "text-and-original-diagram-fallback",
-      "reviewStatus": "author-checked-peer-review-pending"
+      "reviewStatus": "author-checked-peer-review-pending",
+      "officialFigure": {
+        "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/img_shot/pianoroll_general.png",
+        "title": "FL Studio Piano roll",
+        "prompt": "Trace note pitch vertically and duration horizontally. The lower editing lane shows note properties.",
+        "publisher": "Image-Line"
+      }
     },
     {
       "id": "eq-diagnosis",
@@ -391,9 +429,28 @@
         "IL-LEVELS"
       ],
       "activity": "eq",
-      "assessmentIds": [],
+      "assessmentIds": [
+        "EQ-001",
+        "EQ-002",
+        "EQ-003",
+        "EQ-004",
+        "EQ-005",
+        "EQ-006",
+        "EQ-007",
+        "EQ-008",
+        "EQ-009",
+        "EQ-010",
+        "EQ-011",
+        "EQ-012"
+      ],
       "mediaStatus": "text-and-original-diagram-fallback",
-      "reviewStatus": "author-checked-peer-review-pending"
+      "reviewStatus": "author-checked-peer-review-pending",
+      "officialFigure": {
+        "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/img_plug/plugin_fx_FruityParametricEQ2.png",
+        "title": "Fruity Parametric EQ 2",
+        "prompt": "Locate the band tokens, bandwidth controls, and overall output level. A band adjustment and an output trim have different jobs.",
+        "publisher": "Image-Line"
+      }
     }
   ]
 }
