@@ -140,7 +140,13 @@
         "NAV-012"
       ],
       "mediaStatus": "text-and-original-diagram-fallback",
-      "reviewStatus": "author-checked-peer-review-pending"
+      "reviewStatus": "author-checked-peer-review-pending",
+      "officialFigure": {
+        "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/img_shot/basics_interface.png",
+        "title": "FL Studio workspace",
+        "prompt": "Find the Playlist timeline, a Channel Rack instrument, and the Mixer. Notice that a timeline lane and an insert are distinct.",
+        "publisher": "Image-Line"
+      }
     },
     {
       "id": "minor-1767",
@@ -283,7 +289,13 @@
         "HARM-012"
       ],
       "mediaStatus": "text-and-original-diagram-fallback",
-      "reviewStatus": "author-checked-peer-review-pending"
+      "reviewStatus": "author-checked-peer-review-pending",
+      "officialFigure": {
+        "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/img_shot/pianoroll_general.png",
+        "title": "FL Studio Piano roll",
+        "prompt": "Trace note pitch vertically and duration horizontally. The lower editing lane shows note properties.",
+        "publisher": "Image-Line"
+      }
     },
     {
       "id": "eq-diagnosis",
@@ -432,7 +444,13 @@
         "EQ-012"
       ],
       "mediaStatus": "text-and-original-diagram-fallback",
-      "reviewStatus": "author-checked-peer-review-pending"
+      "reviewStatus": "author-checked-peer-review-pending",
+      "officialFigure": {
+        "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/img_plug/plugin_fx_FruityParametricEQ2.png",
+        "title": "Fruity Parametric EQ 2",
+        "prompt": "Locate the band tokens, bandwidth controls, and overall output level. A band adjustment and an output trim have different jobs.",
+        "publisher": "Image-Line"
+      }
     }
   ]
 }
