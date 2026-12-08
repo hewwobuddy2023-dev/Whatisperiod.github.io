@@ -34,6 +34,18 @@ const {chromium} = require('playwright');
       await summary.waitFor();
       await summary.click();
       assert(await page.locator('.applied-study fieldset').count() > 0,id);
+      if (id === '36') {
+        const study = page.locator('.applied-study');
+        await study.getByRole('button',{name:'Check arrangement'}).click();
+        assert.match(await study.locator('[data-status]').innerText(),/Revise: Leave bars/);
+        await study.getByLabel('Bar 2 lead').selectOption('short');
+        await study.getByLabel('Bar 3 lead').selectOption('rest');
+        await study.getByRole('button',{name:'Check arrangement'}).click();
+        assert.doesNotMatch(await study.locator('[data-status]').innerText(),/Revise/);
+        await study.getByRole('button',{name:'Play arrangement'}).click();
+        assert.match(await study.locator('[data-status]').innerText(),/Playing four bars/);
+        await study.getByRole('button',{name:'Stop arrangement'}).click();
+      }
     }
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     assert.deepEqual(errors,[]);
