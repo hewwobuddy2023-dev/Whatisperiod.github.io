@@ -1,0 +1,4895 @@
+{
+  "baseSha": "b73df2a0f4023e56fcfa0e4b1da430c1f9f8923f",
+  "curriculumSha256": "42fa209f28e16b4ef48af0933710418b65d997e2f1dc9b943d3de47cff227bfb",
+  "totals": {
+    "lessons": 72,
+    "modules": 16,
+    "lessonChecks": 242,
+    "examOnly": 33,
+    "distinctVideos": 8,
+    "videoResourceOccurrences": 34,
+    "lessonsWithVideo": 28
+  },
+  "findings": [
+    {
+      "severity": "high",
+      "finding": "Module examBank() combines lesson questions with exam-only questions; this is not an independent transfer bank.",
+      "evidence": "progression.js examBank and inline copy in index.html",
+      "action": "Pilot uses disjoint practice and exam pools; keep legacy history versioned."
+    },
+    {
+      "severity": "medium",
+      "finding": "Every lesson check stores correct answer as first option; runtime ordering varies, so stored order alone does not prove learner-visible bias.",
+      "action": "Use seeded independent option shuffling and stable IDs."
+    },
+    {
+      "severity": "medium",
+      "finding": "Legacy items provide one overall explanation, not rationale per distractor.",
+      "action": "New items explain every option."
+    },
+    {
+      "severity": "medium",
+      "finding": "Baseline videos lack reviewed clip bounds and on-screen action evidence.",
+      "action": "No inferred checkpoints; candidate status and equivalent original fallback."
+    },
+    {
+      "severity": "medium",
+      "finding": "Live lesson representations are duplicated in inline data, curriculum.json and supplemental reader layers.",
+      "action": "C01/C02 adapter must specify precedence, IDs and version mapping."
+    },
+    {
+      "severity": "low",
+      "finding": "Question stem HARM-011 in new pilot combines seventh-chord interpretation with triad lesson; supporting A-C#-E over F# explanation is explicitly taught.",
+      "action": "Independent reviewer should assess cognitive load."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "01",
+      "sequence": 1,
+      "module": "Foundations",
+      "title": "Pitch and the keyboard",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 5,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": true,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "02",
+      "sequence": 2,
+      "module": "Foundations",
+      "title": "Intervals and distance",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "03",
+      "sequence": 3,
+      "module": "Foundations",
+      "title": "Pulse, tempo and meter",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "04",
+      "sequence": 4,
+      "module": "Foundations",
+      "title": "MIDI versus audio",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "05",
+      "sequence": 5,
+      "module": "Foundations",
+      "title": "Ear training and relative pitch",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "06",
+      "sequence": 6,
+      "module": "Foundations",
+      "title": "FL Studio workflow",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "49",
+      "sequence": 7,
+      "module": "Musicianship II",
+      "title": "Staff notation and clefs",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "50",
+      "sequence": 8,
+      "module": "Musicianship II",
+      "title": "Rhythmic notation, ties and compound meter",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "51",
+      "sequence": 9,
+      "module": "Musicianship II",
+      "title": "Key signatures and the circle of fifths",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "52",
+      "sequence": 10,
+      "module": "Musicianship II",
+      "title": "Sight-singing and solfege",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "53",
+      "sequence": 11,
+      "module": "Musicianship II",
+      "title": "Melodic and harmonic dictation",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "07",
+      "sequence": 12,
+      "module": "Harmony I",
+      "title": "Major and natural minor scales",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "08",
+      "sequence": 13,
+      "module": "Harmony I",
+      "title": "Scale degrees and 1\u20137\u20136\u20137",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 5,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": true,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "09",
+      "sequence": 14,
+      "module": "Harmony I",
+      "title": "Triads: major, minor and diminished",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "10",
+      "sequence": 15,
+      "module": "Harmony I",
+      "title": "Diatonic chords and Roman numerals",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 5,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": true,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "11",
+      "sequence": 16,
+      "module": "Harmony I",
+      "title": "Chord progressions and harmonic rhythm",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "12",
+      "sequence": 17,
+      "module": "Harmony I",
+      "title": "Inversions and voice leading",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "13",
+      "sequence": 18,
+      "module": "Harmony II",
+      "title": "Sevenths and ninths",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "14",
+      "sequence": 19,
+      "module": "Harmony II",
+      "title": "Suspensions, added tones and slash chords",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "15",
+      "sequence": 20,
+      "module": "Harmony II",
+      "title": "Harmonic function and cadences",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "16",
+      "sequence": 21,
+      "module": "Harmony II",
+      "title": "Harmonic minor, modes and borrowing",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "17",
+      "sequence": 22,
+      "module": "Harmony II",
+      "title": "Register, spacing and voicing",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 5,
+      "examOnly": 1,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": true,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "18",
+      "sequence": 23,
+      "module": "Harmony II",
+      "title": "Modulation and harmonic contrast",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "54",
+      "sequence": 24,
+      "module": "Advanced harmony",
+      "title": "Two-voice counterpoint",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "55",
+      "sequence": 25,
+      "module": "Advanced harmony",
+      "title": "Four-part writing and chord resolution",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "56",
+      "sequence": 26,
+      "module": "Advanced harmony",
+      "title": "Secondary dominants and tonicization",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "57",
+      "sequence": 27,
+      "module": "Advanced harmony",
+      "title": "Borrowed chords and chromatic color",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "58",
+      "sequence": 28,
+      "module": "Advanced harmony",
+      "title": "Jazz color and guide tones",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "59",
+      "sequence": 29,
+      "module": "Advanced harmony",
+      "title": "Harmonic analysis of loop-based music",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "19",
+      "sequence": 30,
+      "module": "Composition",
+      "title": "Motifs and melodic identity",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 5,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": true,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "20",
+      "sequence": 31,
+      "module": "Composition",
+      "title": "Phrase, question and answer",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "21",
+      "sequence": 32,
+      "module": "Composition",
+      "title": "Chord tones and non-chord tones",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "22",
+      "sequence": 33,
+      "module": "Composition",
+      "title": "Melodic rhythm and syncopation",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "23",
+      "sequence": 34,
+      "module": "Composition",
+      "title": "Arpeggios and chord stabs",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "24",
+      "sequence": 35,
+      "module": "Composition",
+      "title": "Basslines that serve harmony",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 5,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": true,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "25",
+      "sequence": 36,
+      "module": "Composition",
+      "title": "Countermelody and negative space",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "26",
+      "sequence": 37,
+      "module": "Composition",
+      "title": "Repetition, variation and arrangement",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "60",
+      "sequence": 38,
+      "module": "Composition seminar",
+      "title": "Melodic contour, sequence and climax",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": true
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "61",
+      "sequence": 39,
+      "module": "Composition seminar",
+      "title": "Phrase rhythm and hypermeter",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "62",
+      "sequence": 40,
+      "module": "Composition seminar",
+      "title": "Texture, orchestration and register",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "63",
+      "sequence": 41,
+      "module": "Composition seminar",
+      "title": "Reggaeton history and stylistic analysis",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "27",
+      "sequence": 42,
+      "module": "Sound design",
+      "title": "Waveforms and harmonics",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "28",
+      "sequence": 43,
+      "module": "Sound design",
+      "title": "ADSR and articulation",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "29",
+      "sequence": 44,
+      "module": "Sound design",
+      "title": "Filters and resonance",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "30",
+      "sequence": 45,
+      "module": "Sound design",
+      "title": "LFOs, modulation and movement",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "31",
+      "sequence": 46,
+      "module": "Sound design",
+      "title": "Sub, Reese and distorted bass",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 5,
+      "examOnly": 1,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": true,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "32",
+      "sequence": 47,
+      "module": "Sound design",
+      "title": "Plucks, pads and synth stabs",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "33",
+      "sequence": 48,
+      "module": "Sound design",
+      "title": "Sampling, tuning and envelopes",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "34",
+      "sequence": 49,
+      "module": "Sound design",
+      "title": "Delay, reverb and spatial design",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "64",
+      "sequence": 50,
+      "module": "Advanced synthesis",
+      "title": "Amplitude and frequency modulation",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "65",
+      "sequence": 51,
+      "module": "Advanced synthesis",
+      "title": "Wavetable, additive and waveshaping synthesis",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "66",
+      "sequence": 52,
+      "module": "Advanced synthesis",
+      "title": "Sampling, granular methods and resynthesis",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "35",
+      "sequence": 53,
+      "module": "Production",
+      "title": "Critical listening and references",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "36",
+      "sequence": 54,
+      "module": "Production",
+      "title": "Form and energy mapping",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 5,
+      "examOnly": 1,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": true,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "37",
+      "sequence": 55,
+      "module": "Production",
+      "title": "Beat switches and tempo changes",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "38",
+      "sequence": 56,
+      "module": "Production",
+      "title": "Vocal-ready instrumental arrangement",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "39",
+      "sequence": 57,
+      "module": "Mixing",
+      "title": "Gain staging, routing and headroom",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 5,
+      "examOnly": 1,
+      "videoOccurrences": 3,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": true,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "40",
+      "sequence": 58,
+      "module": "Mixing",
+      "title": "EQ and masking",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 5,
+      "examOnly": 1,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": true,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "41",
+      "sequence": 59,
+      "module": "Mixing",
+      "title": "Compression and transients",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 5,
+      "examOnly": 1,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": true,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "42",
+      "sequence": 60,
+      "module": "Mixing",
+      "title": "Kick/sub interaction and sidechain",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 5,
+      "examOnly": 1,
+      "videoOccurrences": 2,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": true,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "43",
+      "sequence": 61,
+      "module": "Mixing",
+      "title": "Stereo, phase and mono compatibility",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 5,
+      "examOnly": 1,
+      "videoOccurrences": 2,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": true,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "44",
+      "sequence": 62,
+      "module": "Mixing",
+      "title": "Saturation, clipping, limiting and mastering",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 2,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "45",
+      "sequence": 63,
+      "module": "Engineering",
+      "title": "Audio fundamentals and recording",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "67",
+      "sequence": 64,
+      "module": "Engineering II",
+      "title": "Digital filters, aliasing and oversampling",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "68",
+      "sequence": 65,
+      "module": "Engineering II",
+      "title": "Recording, microphones and room acoustics",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "69",
+      "sequence": 66,
+      "module": "Engineering II",
+      "title": "Dynamics, loudness and perceptual listening",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 2,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "70",
+      "sequence": 67,
+      "module": "Engineering II",
+      "title": "Automation, editing and delivery",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 0,
+      "videoOccurrences": 1,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "46",
+      "sequence": 68,
+      "module": "Reference analysis",
+      "title": "Transcription and source separation",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "47",
+      "sequence": 69,
+      "module": "Reference analysis",
+      "title": "Reference forensics and reproducibility",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "71",
+      "sequence": 70,
+      "module": "Professional practice",
+      "title": "Rights, credits and collaboration",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "48",
+      "sequence": 71,
+      "module": "Capstone",
+      "title": "Portfolio, critique and producer identity",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    },
+    {
+      "id": "72",
+      "sequence": 72,
+      "module": "Capstone",
+      "title": "Capstone defense and professional critique",
+      "objectiveStatus": "No stable measurable objective IDs in baseline; topic/title is not an objective map.",
+      "questions": 3,
+      "examOnly": 1,
+      "videoOccurrences": 0,
+      "fieldsPresent": {
+        "lecture": true,
+        "worked": true,
+        "assignment": true,
+        "misconception": true,
+        "deep": false,
+        "demo": false
+      },
+      "reviewStatus": "Source structure and all associated stem/answer pairs inspected; lesson prose and media not certified by this audit."
+    }
+  ],
+  "questions": [
+    {
+      "lessonId": "01",
+      "path": "curriculum.json/01/questions/0",
+      "stem": "How many semitones make an octave?",
+      "answer": "12",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "01",
+      "path": "curriculum.json/01/questions/1",
+      "stem": "Which FL note is MIDI 69?",
+      "answer": "A5",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "01",
+      "path": "curriculum.json/01/questions/2",
+      "stem": "A tone at 220 Hz moved up an octave has what frequency?",
+      "answer": "440 Hz",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "01",
+      "path": "curriculum.json/01/questions/3",
+      "stem": "Which is middle C in FL Studio?",
+      "answer": "C5 / MIDI 60 / 261.63 Hz",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "01",
+      "path": "curriculum.json/01/questions/4",
+      "stem": "A 46.25 Hz fundamental has a second harmonic near\u2026",
+      "answer": "92.50 Hz",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "01",
+      "path": "curriculum.json/01/examQuestions/0",
+      "stem": "A spectrum shows peaks at 92.5 and 138.75 Hz while a MIDI 30 note is held. What should be checked first?",
+      "answer": "Whether they are harmonics of the 46.25 Hz fundamental",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "02",
+      "path": "curriculum.json/02/questions/0",
+      "stem": "How far is a perfect fifth?",
+      "answer": "7 semitones",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "02",
+      "path": "curriculum.json/02/questions/1",
+      "stem": "Using interval spelling, C to Eb is a\u2026",
+      "answer": "minor third",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "02",
+      "path": "curriculum.json/02/questions/2",
+      "stem": "What is the octave inversion of a minor third?",
+      "answer": "Major sixth",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "03",
+      "path": "curriculum.json/03/questions/0",
+      "stem": "How long is one 4/4 bar at 96 BPM?",
+      "answer": "2.5 seconds",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "03",
+      "path": "curriculum.json/03/questions/1",
+      "stem": "How many sixteenths fit in 4/4?",
+      "answer": "16",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "03",
+      "path": "curriculum.json/03/questions/2",
+      "stem": "At 100 BPM how long are four 4/4 bars?",
+      "answer": "9.6 seconds",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "04",
+      "path": "curriculum.json/04/questions/0",
+      "stem": "What does MIDI store?",
+      "answer": "Performance events",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "04",
+      "path": "curriculum.json/04/questions/1",
+      "stem": "Changing the instrument usually changes...",
+      "answer": "Timbre",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "04",
+      "path": "curriculum.json/04/questions/2",
+      "stem": "What controls the actual tail after a synthesizer note-off?",
+      "answer": "Release envelope",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "05",
+      "path": "curriculum.json/05/questions/0",
+      "stem": "Relative pitch is recognizing...",
+      "answer": "Relationships between notes",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "05",
+      "path": "curriculum.json/05/questions/1",
+      "stem": "A repeatable test should vary...",
+      "answer": "Root pitch",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "05",
+      "path": "curriculum.json/05/questions/2",
+      "stem": "Which practice isolates chord quality best?",
+      "answer": "Same root, matched level, major vs minor",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "06",
+      "path": "curriculum.json/06/questions/0",
+      "stem": "Where do you edit pitched MIDI notes?",
+      "answer": "Piano Roll",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "06",
+      "path": "curriculum.json/06/questions/1",
+      "stem": "Where do you arrange patterns into a song?",
+      "answer": "Playlist",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "06",
+      "path": "curriculum.json/06/questions/2",
+      "stem": "What should you check if bus routing unexpectedly doubles volume?",
+      "answer": "Parallel direct path to master",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "49",
+      "path": "curriculum.json/49/questions/0",
+      "stem": "What MIDI number is middle C?",
+      "answer": "60",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "49",
+      "path": "curriculum.json/49/questions/1",
+      "stem": "FL C4 corresponds to which MIDI number?",
+      "answer": "48",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "49",
+      "path": "curriculum.json/49/questions/2",
+      "stem": "What does a clef establish?",
+      "answer": "Which pitch corresponds to a staff position",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "49",
+      "path": "curriculum.json/49/examQuestions/0",
+      "stem": "A written pitch is scientific E4. Which FL octave label corresponds to MIDI 64?",
+      "answer": "E5",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "50",
+      "path": "curriculum.json/50/questions/0",
+      "stem": "How many dotted-quarter beats are normally in 6/8?",
+      "answer": "2",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "50",
+      "path": "curriculum.json/50/questions/1",
+      "stem": "A dotted quarter equals how many eighths?",
+      "answer": "3",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "50",
+      "path": "curriculum.json/50/questions/2",
+      "stem": "What does a tie between equal pitches do?",
+      "answer": "Extends the note without a new attack",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "51",
+      "path": "curriculum.json/51/questions/0",
+      "stem": "How many sharps in F# minor's key signature?",
+      "answer": "3",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "51",
+      "path": "curriculum.json/51/questions/1",
+      "stem": "Relative minor of E major?",
+      "answer": "C# minor",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "51",
+      "path": "curriculum.json/51/questions/2",
+      "stem": "Moving G major to D major adds which sharp?",
+      "answer": "C#",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "52",
+      "path": "curriculum.json/52/questions/0",
+      "stem": "Movable do usually represents what?",
+      "answer": "The tonic",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "52",
+      "path": "curriculum.json/52/questions/1",
+      "stem": "What changes when a movable-do exercise is transposed?",
+      "answer": "Absolute pitches",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "52",
+      "path": "curriculum.json/52/questions/2",
+      "stem": "In do-based minor, which syllable indicates lowered third?",
+      "answer": "Me",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "53",
+      "path": "curriculum.json/53/questions/0",
+      "stem": "Which should come before naming every note in dictation?",
+      "answer": "Find pulse and reference pitch",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "53",
+      "path": "curriculum.json/53/questions/1",
+      "stem": "What can you compare to ground truth?",
+      "answer": "Predicted MIDI pitch and onset",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "53",
+      "path": "curriculum.json/53/questions/2",
+      "stem": "When two possible bass notes fit a mix, what should you do?",
+      "answer": "Test both and record uncertainty",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "53",
+      "path": "curriculum.json/53/examQuestions/0",
+      "stem": "Two pitch candidates differ by an octave in a dense mix. Which evidence is most helpful?",
+      "answer": "A stable isolated fundamental and its harmonic series",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "07",
+      "path": "curriculum.json/07/questions/0",
+      "stem": "Which offset distinguishes natural minor's third?",
+      "answer": "3",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "07",
+      "path": "curriculum.json/07/questions/1",
+      "stem": "What is the sixth note of C# natural minor?",
+      "answer": "A",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "07",
+      "path": "curriculum.json/07/questions/2",
+      "stem": "Which is the relative major of F# minor?",
+      "answer": "A major",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "08",
+      "path": "curriculum.json/08/questions/0",
+      "stem": "What are the roots of 1\u20137\u20136\u20137 in C# minor?",
+      "answer": "C# B A B",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "08",
+      "path": "curriculum.json/08/questions/1",
+      "stem": "Does the numeric progression specify note lengths?",
+      "answer": "No",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "08",
+      "path": "curriculum.json/08/questions/2",
+      "stem": "In F# minor, degree 7 is what note?",
+      "answer": "E",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "08",
+      "path": "curriculum.json/08/questions/3",
+      "stem": "In A natural minor, 1\u20137\u20136\u20137 gives which roots?",
+      "answer": "A G F G",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "08",
+      "path": "curriculum.json/08/questions/4",
+      "stem": "In C# natural minor, the VII triad contains\u2026",
+      "answer": "B D# F#",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "08",
+      "path": "curriculum.json/08/examQuestions/0",
+      "stem": "A chart says i\u2013VII\u2013VI\u2013VII, but the bass holds C# through all four chords. What is true?",
+      "answer": "The written chord roots and the actual bass line differ; the bass can be a pedal",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "09",
+      "path": "curriculum.json/09/questions/0",
+      "stem": "What offsets form a minor triad?",
+      "answer": "0 3 7",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "09",
+      "path": "curriculum.json/09/questions/1",
+      "stem": "C# E G# is...",
+      "answer": "C# minor",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "09",
+      "path": "curriculum.json/09/questions/2",
+      "stem": "Which intervals make an augmented triad from its root?",
+      "answer": "0, 4, 8",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "10",
+      "path": "curriculum.json/10/questions/0",
+      "stem": "Which is the VI chord in C# natural minor?",
+      "answer": "A major",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "10",
+      "path": "curriculum.json/10/questions/1",
+      "stem": "In natural minor, degree ii normally forms...",
+      "answer": "Diminished",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "10",
+      "path": "curriculum.json/10/questions/2",
+      "stem": "What triad occurs on degree 5 of C# natural minor?",
+      "answer": "G# minor",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "10",
+      "path": "curriculum.json/10/questions/3",
+      "stem": "Which chord is formed by D#, F#, A in C# minor?",
+      "answer": "D# diminished",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "10",
+      "path": "curriculum.json/10/questions/4",
+      "stem": "Which can pass a C# minor triad spelling check?",
+      "answer": "E5 G#5 C#6",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "10",
+      "path": "curriculum.json/10/examQuestions/0",
+      "stem": "A four-bar progression contains three correct notes in every bar, but all four bass roots are different from the intended roots. What must be investigated?",
+      "answer": "Whether the bass creates intended inversions or an unintended harmonic change",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "11",
+      "path": "curriculum.json/11/questions/0",
+      "stem": "Harmonic rhythm describes...",
+      "answer": "When chords change",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "11",
+      "path": "curriculum.json/11/questions/1",
+      "stem": "Can one chord support an entire section?",
+      "answer": "Yes",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "11",
+      "path": "curriculum.json/11/questions/2",
+      "stem": "A four-note stab repeats eight times over one unchanged chord. How many harmonic changes occurred?",
+      "answer": "Zero",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "12",
+      "path": "curriculum.json/12/questions/0",
+      "stem": "What is the lowest note in first-inversion C#m?",
+      "answer": "E",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "12",
+      "path": "curriculum.json/12/questions/1",
+      "stem": "Why retain common tones?",
+      "answer": "Smoother voice leading",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "12",
+      "path": "curriculum.json/12/questions/2",
+      "stem": "C# E A over an A bass produces what combined inversion?",
+      "answer": "Root position A major",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "13",
+      "path": "curriculum.json/13/questions/0",
+      "stem": "What note turns C#m into C#m7?",
+      "answer": "B",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "13",
+      "path": "curriculum.json/13/questions/1",
+      "stem": "What is the ninth of C#?",
+      "answer": "D#",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "13",
+      "path": "curriculum.json/13/questions/2",
+      "stem": "What separates Cadd9 from Cmaj9?",
+      "answer": "Cmaj9 includes B; Cadd9 need not",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "13",
+      "path": "curriculum.json/13/examQuestions/0",
+      "stem": "A chord contains C E G B D. Which label fits?",
+      "answer": "Cmaj9",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "14",
+      "path": "curriculum.json/14/questions/0",
+      "stem": "A sus4 chord replaces which tone?",
+      "answer": "Third",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "14",
+      "path": "curriculum.json/14/questions/1",
+      "stem": "Does add9 require a seventh?",
+      "answer": "No",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "14",
+      "path": "curriculum.json/14/questions/2",
+      "stem": "What distinguishes Cadd9 from Csus2?",
+      "answer": "Cadd9 retains E; Csus2 replaces E with D",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "15",
+      "path": "curriculum.json/15/questions/0",
+      "stem": "Why does G# major pull toward C#?",
+      "answer": "B# moves up to C#",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "15",
+      "path": "curriculum.json/15/questions/1",
+      "stem": "Does all reggaeton need a classical cadence?",
+      "answer": "No",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "15",
+      "path": "curriculum.json/15/questions/2",
+      "stem": "What creates the leading-tone pull in C# minor V?",
+      "answer": "B# rising to C#",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "16",
+      "path": "curriculum.json/16/questions/0",
+      "stem": "What changes in harmonic minor?",
+      "answer": "Raised seventh",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "16",
+      "path": "curriculum.json/16/questions/1",
+      "stem": "Phrygian differs from natural minor at...",
+      "answer": "Degree 2",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "16",
+      "path": "curriculum.json/16/questions/2",
+      "stem": "Which natural-minor degree changes to create Dorian?",
+      "answer": "6 rises",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "16",
+      "path": "curriculum.json/16/examQuestions/0",
+      "stem": "C# natural minor changes B to B#. What new dominant triad results?",
+      "answer": "G# major",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "17",
+      "path": "curriculum.json/17/questions/0",
+      "stem": "Voicing changes...",
+      "answer": "Note distribution",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "17",
+      "path": "curriculum.json/17/questions/1",
+      "stem": "Why avoid dense low chords?",
+      "answer": "They can mask one another",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "17",
+      "path": "curriculum.json/17/questions/2",
+      "stem": "Which operation preserves pitch classes but changes register?",
+      "answer": "Move a chord tone up an octave",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "17",
+      "path": "curriculum.json/17/questions/3",
+      "stem": "Moving C#5 to D5 changes the voice by\u2026",
+      "answer": "1 semitone",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "17",
+      "path": "curriculum.json/17/questions/4",
+      "stem": "Which voice is common between F#m and D major?",
+      "answer": "F#",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "17",
+      "path": "curriculum.json/17/examQuestions/0",
+      "stem": "A student moves every chord up seven semitones instead of inverting its tones. What changed?",
+      "answer": "The chord pitch classes and roots have been transposed",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "18",
+      "path": "curriculum.json/18/questions/0",
+      "stem": "Relative major of C# minor?",
+      "answer": "E major",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "18",
+      "path": "curriculum.json/18/questions/1",
+      "stem": "What establishes a new tonal center?",
+      "answer": "Musical emphasis and resolution",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "18",
+      "path": "curriculum.json/18/questions/2",
+      "stem": "What best demonstrates a modulation?",
+      "answer": "Sustained evidence of a new tonic",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "54",
+      "path": "curriculum.json/54/questions/0",
+      "stem": "What is contrary motion?",
+      "answer": "Voices move in opposite directions",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "54",
+      "path": "curriculum.json/54/questions/1",
+      "stem": "One voice holds while the other moves. What motion?",
+      "answer": "Oblique",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "54",
+      "path": "curriculum.json/54/questions/2",
+      "stem": "What makes a voice contrapuntally independent?",
+      "answer": "Its own meaningful contour and rhythm",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "54",
+      "path": "curriculum.json/54/examQuestions/0",
+      "stem": "A bass descends while a lead ascends. What relationship is present?",
+      "answer": "Contrary motion",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "55",
+      "path": "curriculum.json/55/questions/0",
+      "stem": "Where does the chordal seventh of G7 commonly resolve in C?",
+      "answer": "F down to E",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "55",
+      "path": "curriculum.json/55/questions/1",
+      "stem": "In C major, where does B normally resolve in a V\u2013I cadence?",
+      "answer": "Up to C",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "55",
+      "path": "curriculum.json/55/questions/2",
+      "stem": "What is a practical reason to spread voices?",
+      "answer": "Improve clarity and register separation",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "56",
+      "path": "curriculum.json/56/questions/0",
+      "stem": "In C major, D7\u2192G is what?",
+      "answer": "V7/V to V",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "56",
+      "path": "curriculum.json/56/questions/1",
+      "stem": "A7 resolving to Dm in A minor is what?",
+      "answer": "V7/iv",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "56",
+      "path": "curriculum.json/56/questions/2",
+      "stem": "Which pitch in A7 leads to D?",
+      "answer": "C#",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "57",
+      "path": "curriculum.json/57/questions/0",
+      "stem": "Which pitch makes Fm different from F major?",
+      "answer": "Ab instead of A",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "57",
+      "path": "curriculum.json/57/questions/1",
+      "stem": "C major to F minor uses which borrowed harmony?",
+      "answer": "iv",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "57",
+      "path": "curriculum.json/57/questions/2",
+      "stem": "What remains stable during modal mixture?",
+      "answer": "Tonic",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "58",
+      "path": "curriculum.json/58/questions/0",
+      "stem": "Which two notes are guide tones of G7?",
+      "answer": "B and F",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "58",
+      "path": "curriculum.json/58/questions/1",
+      "stem": "What can a shell voicing omit?",
+      "answer": "Fifth",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "58",
+      "path": "curriculum.json/58/questions/2",
+      "stem": "F in Dm7 to F in G7 is what?",
+      "answer": "Common tone",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "58",
+      "path": "curriculum.json/58/examQuestions/0",
+      "stem": "Dm7\u2192G7\u2192Cmaj7: what happens to F in G7 at a conventional resolution?",
+      "answer": "It resolves down to E",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "59",
+      "path": "curriculum.json/59/questions/0",
+      "stem": "Why can two keys share one chord collection?",
+      "answer": "Relative major/minor share pitch classes",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "59",
+      "path": "curriculum.json/59/questions/1",
+      "stem": "Am\u2013F\u2013C\u2013G in C major begins on which numeral?",
+      "answer": "vi",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "59",
+      "path": "curriculum.json/59/questions/2",
+      "stem": "What supports A as tonic instead of C?",
+      "answer": "Melodic resolutions and bass emphasis on A",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "19",
+      "path": "curriculum.json/19/questions/0",
+      "stem": "What makes a motif recognizable?",
+      "answer": "Recurring rhythmic or pitch identity",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "19",
+      "path": "curriculum.json/19/questions/1",
+      "stem": "Best first variation?",
+      "answer": "Change one feature",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "19",
+      "path": "curriculum.json/19/questions/2",
+      "stem": "Which preserves a motif most clearly?",
+      "answer": "Keep rhythm and contour, vary final note",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "19",
+      "path": "curriculum.json/19/questions/3",
+      "stem": "What remains constant in a rhythmic motif when pitches change?",
+      "answer": "The onset and duration pattern",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "19",
+      "path": "curriculum.json/19/questions/4",
+      "stem": "A four-note motive repeats, then its final note changes to fit a new chord. What is this?",
+      "answer": "Motivic variation",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "19",
+      "path": "curriculum.json/19/examQuestions/0",
+      "stem": "A phrase has convincing pitches but sounds indecisive because every onset pattern changes. What isolated experiment is best?",
+      "answer": "Keep the pitches and repeat a clear rhythmic cell",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "20",
+      "path": "curriculum.json/20/questions/0",
+      "stem": "What can make an answer feel settled?",
+      "answer": "A stable chord tone and rhythmic arrival",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "20",
+      "path": "curriculum.json/20/questions/1",
+      "stem": "A repeated opening helps...",
+      "answer": "Link the phrases",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "20",
+      "path": "curriculum.json/20/questions/2",
+      "stem": "Which is a plausible phrase-ending cue?",
+      "answer": "A rest and arrival on a stable pitch",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "21",
+      "path": "curriculum.json/21/questions/0",
+      "stem": "Over C#m, which is a basic chord tone?",
+      "answer": "E",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "21",
+      "path": "curriculum.json/21/questions/1",
+      "stem": "A neighbor tone typically...",
+      "answer": "Leaves and returns to a note",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "21",
+      "path": "curriculum.json/21/questions/2",
+      "stem": "Over Am, what is D in C\u2013D\u2013E?",
+      "answer": "Passing tone",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "22",
+      "path": "curriculum.json/22/questions/0",
+      "stem": "What is syncopation?",
+      "answer": "Emphasis on unexpected beat positions",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "22",
+      "path": "curriculum.json/22/questions/1",
+      "stem": "What should decide timing changes?",
+      "answer": "Listening in the groove",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "22",
+      "path": "curriculum.json/22/questions/2",
+      "stem": "What is step 7 in a 16-step 4/4 grid?",
+      "answer": "Beat 2-and",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "23",
+      "path": "curriculum.json/23/questions/0",
+      "stem": "An arpeggio plays chord tones...",
+      "answer": "Successively",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "23",
+      "path": "curriculum.json/23/questions/1",
+      "stem": "What makes a stab different?",
+      "answer": "Short articulation",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "23",
+      "path": "curriculum.json/23/questions/2",
+      "stem": "What distinguishes an arpeggio from a block chord?",
+      "answer": "Chord tones occur sequentially",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "24",
+      "path": "curriculum.json/24/questions/0",
+      "stem": "A bass note not equal to the chord root...",
+      "answer": "Can be intentional",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "24",
+      "path": "curriculum.json/24/questions/1",
+      "stem": "Which FL pitch equals 55 Hz?",
+      "answer": "A2",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "24",
+      "path": "curriculum.json/24/questions/2",
+      "stem": "What is FL F#2 at standard tuning?",
+      "answer": "46.25 Hz",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "24",
+      "path": "curriculum.json/24/questions/3",
+      "stem": "A4 C#5 E5 with F# in the bass gives what combined chord?",
+      "answer": "F#m7",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "24",
+      "path": "curriculum.json/24/questions/4",
+      "stem": "Why might a 46 Hz sub be hard to hear on a phone?",
+      "answer": "The playback system may reproduce little energy at that frequency",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "24",
+      "path": "curriculum.json/24/examQuestions/0",
+      "stem": "A bass is the right pitch but obscures the kick. Which first comparison is most informative?",
+      "answer": "Compare bass envelope and timing with the existing kick at matched level",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "25",
+      "path": "curriculum.json/25/questions/0",
+      "stem": "A useful countermelody should...",
+      "answer": "Support the main hook",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "25",
+      "path": "curriculum.json/25/questions/1",
+      "stem": "What is negative space?",
+      "answer": "Intentional absence of musical events",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "25",
+      "path": "curriculum.json/25/questions/2",
+      "stem": "Which most increases independence between two lines?",
+      "answer": "Different rhythms and complementary registers",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "26",
+      "path": "curriculum.json/26/questions/0",
+      "stem": "What can vary without rewriting melody?",
+      "answer": "Layer density",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "26",
+      "path": "curriculum.json/26/questions/1",
+      "stem": "Should every eight bars always change?",
+      "answer": "No, listen in context",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "26",
+      "path": "curriculum.json/26/questions/2",
+      "stem": "What does A\u2032 usually represent in form analysis?",
+      "answer": "A variant of A",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "60",
+      "path": "curriculum.json/60/questions/0",
+      "stem": "What stays invariant in a contour-preserving transposition?",
+      "answer": "Direction of pitch movement",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "60",
+      "path": "curriculum.json/60/questions/1",
+      "stem": "Rhythm stays fixed but a motif moves up in pitch. What technique?",
+      "answer": "Sequence",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "60",
+      "path": "curriculum.json/60/questions/2",
+      "stem": "What can make a high note feel like a climax?",
+      "answer": "Delaying its first occurrence",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "60",
+      "path": "curriculum.json/60/examQuestions/0",
+      "stem": "The first motif is low; a later version reaches one previously unused higher note. What is one plausible function?",
+      "answer": "A registral climax",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "61",
+      "path": "curriculum.json/61/questions/0",
+      "stem": "An anacrusis is what?",
+      "answer": "Pickup before a strong beat",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "61",
+      "path": "curriculum.json/61/questions/1",
+      "stem": "What is hypermeter?",
+      "answer": "Metric grouping above the bar level",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "61",
+      "path": "curriculum.json/61/questions/2",
+      "stem": "A phrase extends beyond the expected four bars. What changed?",
+      "answer": "Phrase length",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "62",
+      "path": "curriculum.json/62/questions/0",
+      "stem": "Which texture has one dominant melody with accompaniment?",
+      "answer": "Homophony",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "62",
+      "path": "curriculum.json/62/questions/1",
+      "stem": "A single unaccompanied melody is what texture?",
+      "answer": "Monophony",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "62",
+      "path": "curriculum.json/62/questions/2",
+      "stem": "Which change improves independence of layers?",
+      "answer": "Separate rhythmic and registral roles",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "63",
+      "path": "curriculum.json/63/questions/0",
+      "stem": "What is appropriate evidence for a specific production technique?",
+      "answer": "Documented listening and producer demonstration",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "63",
+      "path": "curriculum.json/63/questions/1",
+      "stem": "Should a genre be reduced to one BPM?",
+      "answer": "No",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "63",
+      "path": "curriculum.json/63/questions/2",
+      "stem": "Which is an appropriate comparison task?",
+      "answer": "Compare arrangement and timbre across eras",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "63",
+      "path": "curriculum.json/63/examQuestions/0",
+      "stem": "Two reggaeton references have similar drum feel but different synth textures. What is a valid study method?",
+      "answer": "Hold drum performance constant and compare the texture changes",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "27",
+      "path": "curriculum.json/27/questions/0",
+      "stem": "Which ideal waveform has no harmonics above its fundamental?",
+      "answer": "Sine",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "27",
+      "path": "curriculum.json/27/questions/1",
+      "stem": "Why add a little harmonic content to sub?",
+      "answer": "Improve audibility on smaller speakers",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "27",
+      "path": "curriculum.json/27/questions/2",
+      "stem": "An ideal saw at 100 Hz has its second harmonic at\u2026",
+      "answer": "200 Hz",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "28",
+      "path": "curriculum.json/28/questions/0",
+      "stem": "Sustain is normally a...",
+      "answer": "Level",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "28",
+      "path": "curriculum.json/28/questions/1",
+      "stem": "What controls fade after releasing a note?",
+      "answer": "Release",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "28",
+      "path": "curriculum.json/28/questions/2",
+      "stem": "A short gate ends before the attack finishes. What happens in a typical gate envelope?",
+      "answer": "Release begins from the current level",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "29",
+      "path": "curriculum.json/29/questions/0",
+      "stem": "Low-pass mainly reduces...",
+      "answer": "High frequencies",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "29",
+      "path": "curriculum.json/29/questions/1",
+      "stem": "Resonance emphasizes...",
+      "answer": "The cutoff region",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "29",
+      "path": "curriculum.json/29/questions/2",
+      "stem": "Which filter reduces frequencies on both sides of a passband?",
+      "answer": "Band-pass",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "30",
+      "path": "curriculum.json/30/questions/0",
+      "stem": "What does an LFO usually control?",
+      "answer": "Another parameter",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "30",
+      "path": "curriculum.json/30/questions/1",
+      "stem": "Which parameter controls modulation amount?",
+      "answer": "Depth",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "30",
+      "path": "curriculum.json/30/questions/2",
+      "stem": "What is amplitude LFO modulation called?",
+      "answer": "Tremolo",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "31",
+      "path": "curriculum.json/31/questions/0",
+      "stem": "Why split clean sub and distorted mid layer?",
+      "answer": "Control low-end stability independently",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "31",
+      "path": "curriculum.json/31/questions/1",
+      "stem": "Detuned oscillators can create...",
+      "answer": "Beating",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "31",
+      "path": "curriculum.json/31/questions/2",
+      "stem": "Which MIDI note has a 46.25 Hz fundamental?",
+      "answer": "30",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "31",
+      "path": "curriculum.json/31/questions/3",
+      "stem": "Why can an unlooped one-shot stop before note-off?",
+      "answer": "The sample data ends",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "31",
+      "path": "curriculum.json/31/questions/4",
+      "stem": "At 46.25 Hz, one waveform cycle lasts approximately\u2026",
+      "answer": "21.6 ms",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "31",
+      "path": "curriculum.json/31/examQuestions/0",
+      "stem": "A sampler note sounds a fifth higher than expected. Which first check is correct?",
+      "answer": "Verify the sample root, MIDI number and coarse tuning",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "32",
+      "path": "curriculum.json/32/questions/0",
+      "stem": "A pad usually benefits from...",
+      "answer": "Longer evolution",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "32",
+      "path": "curriculum.json/32/questions/1",
+      "stem": "Why reuse a chord across different patches?",
+      "answer": "Isolate timbre and articulation differences",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "32",
+      "path": "curriculum.json/32/questions/2",
+      "stem": "Which parameter most directly determines pad fade-in?",
+      "answer": "Attack time",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "33",
+      "path": "curriculum.json/33/questions/0",
+      "stem": "Why might a held sample end early?",
+      "answer": "Its recorded audio runs out",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "33",
+      "path": "curriculum.json/33/questions/1",
+      "stem": "What identifies untransposed pitch?",
+      "answer": "Sampler root note",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "33",
+      "path": "curriculum.json/33/questions/2",
+      "stem": "What happens when a two-second sample is resampled up 12 semitones?",
+      "answer": "Duration roughly halves",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "34",
+      "path": "curriculum.json/34/questions/0",
+      "stem": "A dotted eighth is how many quarter beats?",
+      "answer": "0.75",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "34",
+      "path": "curriculum.json/34/questions/1",
+      "stem": "Why might delay confuse transcription?",
+      "answer": "Repeats sound like note events",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "34",
+      "path": "curriculum.json/34/questions/2",
+      "stem": "What increases the number of delay repeats?",
+      "answer": "Feedback",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "64",
+      "path": "curriculum.json/64/questions/0",
+      "stem": "For 440 Hz carrier and 110 Hz AM modulator, upper sideband?",
+      "answer": "550 Hz",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "64",
+      "path": "curriculum.json/64/questions/1",
+      "stem": "For AM carrier 400 Hz and modulator 100 Hz, lower sideband?",
+      "answer": "300 Hz",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "64",
+      "path": "curriculum.json/64/questions/2",
+      "stem": "What changes FM sideband distribution?",
+      "answer": "Modulation index",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "64",
+      "path": "curriculum.json/64/examQuestions/0",
+      "stem": "A 300 Hz carrier is amplitude-modulated by 80 Hz. What ideal sinusoidal AM sidebands occur?",
+      "answer": "220 and 380 Hz",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "65",
+      "path": "curriculum.json/65/questions/0",
+      "stem": "What does additive synthesis combine?",
+      "answer": "Individual partials",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "65",
+      "path": "curriculum.json/65/questions/1",
+      "stem": "What does a wavetable often store?",
+      "answer": "Waveform cycles or frames",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "65",
+      "path": "curriculum.json/65/questions/2",
+      "stem": "Why band-limit digital waveforms?",
+      "answer": "Reduce aliasing",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "65",
+      "path": "curriculum.json/65/examQuestions/0",
+      "stem": "A nonlinear process produces harmonics above Nyquist. What risk follows in digital audio?",
+      "answer": "Aliasing into the audible band",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "66",
+      "path": "curriculum.json/66/questions/0",
+      "stem": "What is a grain in granular synthesis?",
+      "answer": "A short audio fragment",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "66",
+      "path": "curriculum.json/66/questions/1",
+      "stem": "Increasing grain overlap often produces what?",
+      "answer": "Smoother texture",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "66",
+      "path": "curriculum.json/66/questions/2",
+      "stem": "What remains relevant when transforming a commercial sample?",
+      "answer": "Rights and permissions",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "35",
+      "path": "curriculum.json/35/questions/0",
+      "stem": "Why level-match A/B listening?",
+      "answer": "Reduce loudness bias",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "35",
+      "path": "curriculum.json/35/questions/1",
+      "stem": "A detected candidate pitch is...",
+      "answer": "A hypothesis until validated",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "35",
+      "path": "curriculum.json/35/questions/2",
+      "stem": "What is stronger evidence for a precise note?",
+      "answer": "Corroborated pitch and onset in an isolated layer",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "35",
+      "path": "curriculum.json/35/examQuestions/0",
+      "stem": "The louder of two mixes seems better. What is the next controlled comparison?",
+      "answer": "Level-match and repeat A/B",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "36",
+      "path": "curriculum.json/36/questions/0",
+      "stem": "At 92 BPM four bars last about...",
+      "answer": "10.43 seconds",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "36",
+      "path": "curriculum.json/36/questions/1",
+      "stem": "Energy can change through...",
+      "answer": "Density and frequency balance",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "36",
+      "path": "curriculum.json/36/questions/2",
+      "stem": "What can create a stronger return without increasing master gain?",
+      "answer": "Remove low-end weight beforehand",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "36",
+      "path": "curriculum.json/36/questions/3",
+      "stem": "At 80 BPM, how long are eight bars of 4/4?",
+      "answer": "24 seconds",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "36",
+      "path": "curriculum.json/36/questions/4",
+      "stem": "A low-frequency power share rises from 14% to 81%. What does this prove?",
+      "answer": "Low frequencies account for a larger share of measured band power",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "36",
+      "path": "curriculum.json/36/examQuestions/0",
+      "stem": "A chorus return feels weak although its notes are unchanged. What is a useful controlled arrangement test?",
+      "answer": "Reduce selected layers just before it, then restore them",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "37",
+      "path": "curriculum.json/37/questions/0",
+      "stem": "At 80 BPM eighth-note attacks occur at...",
+      "answer": "160 per minute",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "37",
+      "path": "curriculum.json/37/questions/1",
+      "stem": "A switch must change key?",
+      "answer": "No",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "37",
+      "path": "curriculum.json/37/questions/2",
+      "stem": "16 bars at 80 BPM in 4/4 last how long?",
+      "answer": "48 seconds",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "37",
+      "path": "curriculum.json/37/examQuestions/0",
+      "stem": "A section changes from 100 to 80 BPM but doubles subdivisions. What happens to event rate if quarter notes become eighths?",
+      "answer": "100 to 160 attacks/min",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "38",
+      "path": "curriculum.json/38/questions/0",
+      "stem": "Why leave gaps in the lead?",
+      "answer": "Space for another musical voice",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "38",
+      "path": "curriculum.json/38/questions/1",
+      "stem": "Vocal-ready and instrumental arrangements...",
+      "answer": "Can use different density",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "38",
+      "path": "curriculum.json/38/questions/2",
+      "stem": "Which change addresses rhythmic vocal competition directly?",
+      "answer": "Leave space between lead phrases",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "39",
+      "path": "curriculum.json/39/questions/0",
+      "stem": "What is headroom?",
+      "answer": "Margin before clipping or a limit",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "39",
+      "path": "curriculum.json/39/questions/1",
+      "stem": "What should you do before complex EQ?",
+      "answer": "Balance levels and diagnose problems",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "39",
+      "path": "curriculum.json/39/questions/2",
+      "stem": "Two identical in-phase signals at equal amplitude sum by how much?",
+      "answer": "+6 dB",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "39",
+      "path": "curriculum.json/39/questions/3",
+      "stem": "A \u22126 dB fader gain multiplies amplitude by approximately\u2026",
+      "answer": "0.5",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "39",
+      "path": "curriculum.json/39/questions/4",
+      "stem": "Two identical in-phase signals each peak at \u221212 dBFS. The summed peak is approximately\u2026",
+      "answer": "\u22126 dBFS",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "39",
+      "path": "curriculum.json/39/examQuestions/0",
+      "stem": "An insert routes to a bus and directly to master. Both paths are active with unity gain. What should you investigate?",
+      "answer": "Unintended coherent summation or parallel processing",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "40",
+      "path": "curriculum.json/40/questions/0",
+      "stem": "What is masking?",
+      "answer": "One sound obscures another",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "40",
+      "path": "curriculum.json/40/questions/1",
+      "stem": "Should every kick receive +3 dB at 60 Hz?",
+      "answer": "No",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "40",
+      "path": "curriculum.json/40/questions/2",
+      "stem": "Which parameter describes a bell filter's width?",
+      "answer": "Q",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "40",
+      "path": "curriculum.json/40/questions/3",
+      "stem": "A spectrum peak at 2 kHz is what by itself?",
+      "answer": "Evidence of energy near 2 kHz, not proof of a problem",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "40",
+      "path": "curriculum.json/40/questions/4",
+      "stem": "Which filter is suited to broad upper-frequency lift?",
+      "answer": "High shelf",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "40",
+      "path": "curriculum.json/40/examQuestions/0",
+      "stem": "A student increases the high-to-low ratio by cutting the entire low end. Why might the solution fail?",
+      "answer": "It can destroy the desired body without restoring upper energy",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "41",
+      "path": "curriculum.json/41/questions/0",
+      "stem": "At 4:1, 8 dB above threshold becomes...",
+      "answer": "2 dB above",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "41",
+      "path": "curriculum.json/41/questions/1",
+      "stem": "Attack affects...",
+      "answer": "How quickly gain reduction responds",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "41",
+      "path": "curriculum.json/41/questions/2",
+      "stem": "At 2:1 ratio, 10 dB above threshold becomes how far above?",
+      "answer": "5 dB",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "41",
+      "path": "curriculum.json/41/questions/3",
+      "stem": "Threshold \u221218 dBFS, steady input \u22126 dBFS, ratio 3:1. Output before makeup is\u2026",
+      "answer": "\u221214 dBFS",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "41",
+      "path": "curriculum.json/41/questions/4",
+      "stem": "Why might a short peak exceed the static curve prediction?",
+      "answer": "Gain reduction may not reach steady state before the peak ends",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "41",
+      "path": "curriculum.json/41/examQuestions/0",
+      "stem": "A compressed snare sounds louder in a bypass comparison. What comparison is more reliable?",
+      "answer": "Match output level before comparing transient and tone",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "42",
+      "path": "curriculum.json/42/questions/0",
+      "stem": "Sidechain compression is controlled by...",
+      "answer": "A detector signal",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "42",
+      "path": "curriculum.json/42/questions/1",
+      "stem": "What is the best amount of ducking?",
+      "answer": "Enough for the intended groove",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "42",
+      "path": "curriculum.json/42/questions/2",
+      "stem": "At 96 BPM, how long is one quarter note?",
+      "answer": "625 ms",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "42",
+      "path": "curriculum.json/42/questions/3",
+      "stem": "Which process uses a separate trigger signal to control another track?",
+      "answer": "Sidechain compression",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "42",
+      "path": "curriculum.json/42/questions/4",
+      "stem": "If a recovery envelope lasts longer than the trigger spacing, what may occur?",
+      "answer": "The bass remains attenuated before the next trigger",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "42",
+      "path": "curriculum.json/42/examQuestions/0",
+      "stem": "A bass disappears throughout a busy drum section after ducking was added. What should be examined?",
+      "answer": "The attenuation depth and recovery relative to real kick spacing",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "43",
+      "path": "curriculum.json/43/questions/0",
+      "stem": "Why audition mono?",
+      "answer": "Detect cancellation and balance changes",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "43",
+      "path": "curriculum.json/43/questions/1",
+      "stem": "Does wide stereo guarantee better sound?",
+      "answer": "No",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "43",
+      "path": "curriculum.json/43/questions/2",
+      "stem": "Two identical channels with opposite polarity sum to what?",
+      "answer": "Silence ideally",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "43",
+      "path": "curriculum.json/43/questions/3",
+      "stem": "A polarity inversion multiplies each sample by\u2026",
+      "answer": "\u22121",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "43",
+      "path": "curriculum.json/43/questions/4",
+      "stem": "Two identical channels with opposite polarity fold to mono. What is the ideal result?",
+      "answer": "Silence",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "43",
+      "path": "curriculum.json/43/examQuestions/0",
+      "stem": "The left/right signals are similar but one is delayed 5 ms. Is a polarity flip a guaranteed fix across all frequencies?",
+      "answer": "No, delay produces frequency-dependent phase shift",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "44",
+      "path": "curriculum.json/44/questions/0",
+      "stem": "Mastering should begin with...",
+      "answer": "A finished balanced mix",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "44",
+      "path": "curriculum.json/44/questions/1",
+      "stem": "Saturation can add...",
+      "answer": "Harmonics",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "44",
+      "path": "curriculum.json/44/questions/2",
+      "stem": "Which measurement estimates between-sample peaks?",
+      "answer": "True peak",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "45",
+      "path": "curriculum.json/45/questions/0",
+      "stem": "Nyquist for 48 kHz is...",
+      "answer": "24 kHz",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "45",
+      "path": "curriculum.json/45/questions/1",
+      "stem": "Why keep lossless originals?",
+      "answer": "Preserve measurement and editing fidelity",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "45",
+      "path": "curriculum.json/45/questions/2",
+      "stem": "What is Nyquist frequency for 44.1 kHz?",
+      "answer": "22.05 kHz",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "45",
+      "path": "curriculum.json/45/examQuestions/0",
+      "stem": "A 48 kHz PCM file is exported. What is the Nyquist limit?",
+      "answer": "24 kHz",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "67",
+      "path": "curriculum.json/67/questions/0",
+      "stem": "What does oversampling mainly help reduce in nonlinear processing?",
+      "answer": "Aliasing",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "67",
+      "path": "curriculum.json/67/questions/1",
+      "stem": "A 27 kHz component sampled at 48 kHz aliases to?",
+      "answer": "21 kHz",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "67",
+      "path": "curriculum.json/67/questions/2",
+      "stem": "A linear-phase filter may introduce what?",
+      "answer": "Latency and pre-ringing",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "67",
+      "path": "curriculum.json/67/examQuestions/0",
+      "stem": "At 44.1 kHz, a 25 kHz sinusoid aliases to approximately\u2026",
+      "answer": "19.1 kHz",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "68",
+      "path": "curriculum.json/68/questions/0",
+      "stem": "A room dimension of 4 m gives first axial mode near?",
+      "answer": "43 Hz",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "68",
+      "path": "curriculum.json/68/questions/1",
+      "stem": "Moving a microphone farther generally changes what?",
+      "answer": "Direct-to-room ratio",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "68",
+      "path": "curriculum.json/68/questions/2",
+      "stem": "What is proximity effect?",
+      "answer": "Bass rise near many directional microphones",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "69",
+      "path": "curriculum.json/69/questions/0",
+      "stem": "Which comparison better isolates EQ quality?",
+      "answer": "Level-matched A/B",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "69",
+      "path": "curriculum.json/69/questions/1",
+      "stem": "Why can bass sound weaker at low volume?",
+      "answer": "Frequency-dependent hearing sensitivity",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "69",
+      "path": "curriculum.json/69/questions/2",
+      "stem": "Does LUFS measure artistic quality?",
+      "answer": "No",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "69",
+      "path": "curriculum.json/69/examQuestions/0",
+      "stem": "A file has lower peak but higher perceived loudness than another. Is that possible?",
+      "answer": "Yes, peak and loudness measure different properties",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "70",
+      "path": "curriculum.json/70/questions/0",
+      "stem": "Why export stems from a shared start time?",
+      "answer": "Preserve alignment across projects",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "70",
+      "path": "curriculum.json/70/questions/1",
+      "stem": "Automation stores what?",
+      "answer": "Parameter changes over time",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "70",
+      "path": "curriculum.json/70/questions/2",
+      "stem": "Why might a sum of stems not match a limited master?",
+      "answer": "Nonlinear master processing",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "46",
+      "path": "curriculum.json/46/questions/0",
+      "stem": "Does a successful MIDI export prove transcription accuracy?",
+      "answer": "No",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "46",
+      "path": "curriculum.json/46/questions/1",
+      "stem": "What does precision penalize?",
+      "answer": "False positive events",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "46",
+      "path": "curriculum.json/46/questions/2",
+      "stem": "What is recall when 80 of 100 true notes are matched?",
+      "answer": "80%",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "46",
+      "path": "curriculum.json/46/examQuestions/0",
+      "stem": "A transcription predicts 120 notes; 90 match 100 ground-truth notes. What is precision?",
+      "answer": "75%",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "47",
+      "path": "curriculum.json/47/questions/0",
+      "stem": "Why retain a source hash?",
+      "answer": "Identify exact analyzed bytes",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "47",
+      "path": "curriculum.json/47/questions/1",
+      "stem": "Can high recurrence prove identical melody?",
+      "answer": "No",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "47",
+      "path": "curriculum.json/47/questions/2",
+      "stem": "Which is essential to reproduce an audio measurement?",
+      "answer": "Source identity and analysis parameters",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "47",
+      "path": "curriculum.json/47/examQuestions/0",
+      "stem": "Two files have the same title but different source hashes. What is safe to conclude?",
+      "answer": "They are different byte sequences and may need separate evidence records",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "71",
+      "path": "curriculum.json/71/questions/0",
+      "stem": "Does a free download automatically grant commercial rights?",
+      "answer": "No",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "71",
+      "path": "curriculum.json/71/questions/1",
+      "stem": "Which should be recorded in a sample ledger?",
+      "answer": "Source and permitted uses",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "71",
+      "path": "curriculum.json/71/questions/2",
+      "stem": "Does attribution always replace permission?",
+      "answer": "No",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "71",
+      "path": "curriculum.json/71/examQuestions/0",
+      "stem": "A free sample is downloadable but no license is stated. What is the responsible action?",
+      "answer": "Verify permitted use before distributing a project",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "48",
+      "path": "curriculum.json/48/questions/0",
+      "stem": "What best demonstrates production mastery?",
+      "answer": "Finished, reviewed original projects",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "48",
+      "path": "curriculum.json/48/questions/1",
+      "stem": "Before release, verify...",
+      "answer": "Rights, credits and export quality",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "48",
+      "path": "curriculum.json/48/questions/2",
+      "stem": "What is strongest evidence of producing skill?",
+      "answer": "Finished original work with documented revisions",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "48",
+      "path": "curriculum.json/48/examQuestions/0",
+      "stem": "A portfolio contains one strong loop but no completed tracks. What should a capstone require?",
+      "answer": "Finish and document complete original arrangements with revisions",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "72",
+      "path": "curriculum.json/72/questions/0",
+      "stem": "Which is appropriate for judging artistic quality?",
+      "answer": "Independent listening and documented revision",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "72",
+      "path": "curriculum.json/72/questions/1",
+      "stem": "Which defect is objectively checkable?",
+      "answer": "Unintended clipping",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "72",
+      "path": "curriculum.json/72/questions/2",
+      "stem": "How should a revision be judged?",
+      "answer": "Compare with original at matched level",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales",
+        "short-recall-or-low-context-stem"
+      ],
+      "structuralValid": true
+    },
+    {
+      "lessonId": "72",
+      "path": "curriculum.json/72/examQuestions/0",
+      "stem": "A final project passes peak and file checks but independent listeners find the arrangement weak. What is the status?",
+      "answer": "Technically checked; artistic revision still required",
+      "flags": [
+        "correct-stored-first",
+        "three-options-review-plausibility",
+        "no-per-option-rationales"
+      ],
+      "structuralValid": true
+    }
+  ],
+  "questionReviewScope": "All 275 stem/answer pairs read. Choice plausibility and full lesson-objective alignment require further independent review; structural checks are not academic certification."
+}
