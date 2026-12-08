@@ -1,3 +1,4 @@
+import {mountArrangement} from './arrangement-tool.mjs';
 import {mountEnvelope} from './envelope.mjs';
 const files = new Map([
   ['06', 'workflow'], ['08', 'workflow'], ['19', 'workflow'], ['40', 'workflow'],
@@ -91,5 +92,6 @@ export async function mountStudy(lecture, id) {
     list(body, rubric);
   }
   if (id === '24' || id === '31') mountEnvelope(body);
+  if (id === '36' || id === '38') mountArrangement(body);
   renderQuestions(body, study.questions);
 }
