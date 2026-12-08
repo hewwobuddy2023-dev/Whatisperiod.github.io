@@ -9,6 +9,16 @@ export function evaluateMotif(pitches, onsets) {
   };
 }
 
+const PRACTICE_KEY = 'producer-academy-w01-practice-v1';
+function recordPass(lessonId, kind, detail) { // shared with the academy reader: progress[lessonId].practice.passed
+  try {
+    const raw = localStorage.getItem(PRACTICE_KEY), all = raw ? JSON.parse(raw) : {};
+    if (!all || typeof all !== 'object' || Array.isArray(all)) return;
+    const st = all[lessonId] || (all[lessonId] = { notes: '', practice: null, checks: [], answers: {} });
+    st.practice = { at: Date.now(), kind, passed: true, ...detail };
+    localStorage.setItem(PRACTICE_KEY, JSON.stringify(all));
+  } catch { /* storage unavailable: result stays visible on screen only */ }
+}
 function wireLabs() {
   const byId = id => document.getElementById(id);
   byId('simulate').onclick = () => {
@@ -19,6 +29,7 @@ function wireLabs() {
       : samples === 256
         ? 'This is the shortest stable choice in the simulation.'
         : 'The pass meets its deadline. Try a smaller buffer to reduce nominal delay.';
+    if (samples === 256) recordPass('audio-latency', 'latency-simulation', { samples });
     byId('latency-result').textContent = duration.toFixed(2) + ' ms per block. ' + explanation + ' Actual round-trip delay depends on the remaining signal path.';
   };
   const form = byId('motif-form');
@@ -26,6 +37,7 @@ function wireLabs() {
   form.onsubmit = event => {
     event.preventDefault();
     const result = evaluateMotif(read('p'), read('t'));
+    if (result.pitches && result.onsets) recordPass('motif-development', 'motif-transposition', { pitches: read('p'), onsets: read('t') });
     byId('motif-result').textContent = result.pitches && result.onsets
       ? 'Both features match. Compare the two versions and listen for the shared contour and spacings.'
       : (result.pitches ? 'Pitches match. ' : 'Subtract seven semitones from each reference pitch. ') +
