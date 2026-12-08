@@ -4,7 +4,7 @@
 (function(root){
 const KEY='producer-academy-pilot-v1', LAB_KEY='producer-academy-v3-lab-receipts';
 const W_KEY='producer-academy-w01-practice-v1';
-const LAB_FOR={navigation:{id:'nav',kind:'inline'},chords:{kind:'embed',src:'../../content/pilot/index.html#minor-1767/practice'},eq:{kind:'embed',src:'../../content/pilot/index.html#eq-diagnosis/practice'},'latency-lab':{kind:'embed',src:'../../content/foundations/labs.html#latency-title'},'motif-lab':{kind:'embed',src:'../../content/foundations/labs.html#motif-title'}};
+const LAB_FOR={navigation:{id:'nav',kind:'inline'},chords:{kind:'embed',src:'../../content/pilot/index.html?embed#minor-1767/practice'},eq:{kind:'embed',src:'../../content/pilot/index.html?embed#eq-diagnosis/practice'},'latency-lab':{kind:'embed',src:'../../content/foundations/labs.html?embed#latency-title'},'motif-lab':{kind:'embed',src:'../../content/foundations/labs.html?embed#motif-title'}};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function rng(seed){let a=seed>>>0||1;return()=>{a=(a+0x6D2B79F5)>>>0;let t=a;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296;};}
 function seededShuffle(arr,seed){const r=rng(seed),a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
