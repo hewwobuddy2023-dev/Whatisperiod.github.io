@@ -92,7 +92,7 @@
     },
     {
       "id": "NAV-003",
-      "version": 1,
+      "version": 2,
       "objective": "FL-NAV-03",
       "difficulty": 3,
       "cognitive": "analyze",
@@ -106,18 +106,18 @@
         },
         {
           "id": "b",
-          "text": "Whether the bass insert is named Bass",
-          "rationale": "A name does not explain why the transport ignores the arrangement."
+          "text": "Whether the other clips share the bass insert",
+          "rationale": "A shared insert can alter balance, but it does not explain why playback follows the selected pattern rather than the song timeline."
         },
         {
           "id": "c",
-          "text": "Whether the WAV export is 24-bit",
-          "rationale": "Export bit depth does not select the real-time playback source."
+          "text": "Whether the start marker skips the first bar",
+          "rationale": "A song start setting can skip clips, but first establish whether the Playlist is being played at all."
         },
         {
           "id": "d",
-          "text": "Whether the Piano roll is maximized",
-          "rationale": "Window size does not determine Pattern versus Song playback."
+          "text": "Whether the selected pattern’s note channel is muted",
+          "rationale": "That check is more useful if the selected bass is silent. Here it is the only pattern you hear."
         }
       ],
       "answer": [
@@ -400,7 +400,7 @@
     },
     {
       "id": "NAV-010",
-      "version": 1,
+      "version": 2,
       "objective": "FL-NAV-03",
       "difficulty": 3,
       "cognitive": "analyze",
@@ -409,8 +409,8 @@
       "options": [
         {
           "id": "a",
-          "text": "Rewrite the pad’s chord voicing",
-          "rationale": "This changes music despite evidence that its audio reaches the final internal meter."
+          "text": "Check the pad channel’s mixer assignment",
+          "rationale": "The described signal already reaches the pad insert and master. This check is upstream of the observed boundary."
         },
         {
           "id": "b",
@@ -419,13 +419,13 @@
         },
         {
           "id": "c",
-          "text": "Create a second copy of every note",
-          "rationale": "Duplicating notes risks increased level without addressing output monitoring."
+          "text": "Bypass the pad insert’s effects",
+          "rationale": "The master already shows the signal. Bypassing upstream processing is a weaker first test than inspecting the path after the master."
         },
         {
           "id": "d",
-          "text": "Increase every insert until clipping occurs",
-          "rationale": "Overload is not a diagnostic for a disconnected or muted monitor path."
+          "text": "Solo the pad insert and compare its meter with the master",
+          "rationale": "This repeats an upstream comparison that already shows signal. Check what carries it to the headphones."
         }
       ],
       "answer": [
@@ -444,12 +444,12 @@
     },
     {
       "id": "NAV-011",
-      "version": 1,
+      "version": 2,
       "objective": "FL-NAV-04",
       "difficulty": 3,
       "cognitive": "analyze",
       "type": "multi",
-      "stem": "Which two observations support recoverability of your practice deliverable? Select two.",
+      "stem": "Which two observations directly verify the editable project and its separate listening copy? Select two.",
       "options": [
         {
           "id": "a",
@@ -458,8 +458,8 @@
         },
         {
           "id": "b",
-          "text": "The filename contains the word Final",
-          "rationale": "A label is not evidence of recoverable contents."
+          "text": "A project backup exists, but no one has reopened it",
+          "rationale": "A backup is useful. Its existence alone does not show that it opens with the necessary assets."
         },
         {
           "id": "c",
@@ -468,8 +468,8 @@
         },
         {
           "id": "d",
-          "text": "The master fader is at its highest setting",
-          "rationale": "Maximum gain has no necessary relationship to recovery or correct export."
+          "text": "The offline export completed without an error dialog",
+          "rationale": "Export completion does not establish that the result plays correctly or includes the intended section."
         }
       ],
       "answer": [
@@ -1262,27 +1262,27 @@
     },
     {
       "id": "EQ-006",
-      "version": 1,
+      "version": 2,
       "objective": "EQ-03",
       "difficulty": 3,
       "cognitive": "analyze",
       "type": "single",
-      "stem": "A sample’s internal peaks clip after an EQ boost. Lowering the speaker volume makes it quieter. What remains unresolved?",
+      "stem": "A fixed-point export clips after an EQ boost. Lowering the speaker volume makes playback quieter. What remains unresolved?",
       "options": [
         {
           "id": "a",
-          "text": "The speaker setting must alter the MIDI notes",
-          "rationale": "Speaker volume does not edit the performance."
+          "text": "The original recording must be clipped before the EQ",
+          "rationale": "The fault was observed after the boost. Inspect points before and after the processor to locate its origin."
         },
         {
           "id": "b",
-          "text": "The recording’s duration must have doubled",
-          "rationale": "Monitoring gain does not determine duration."
+          "text": "The lower monitor level restores headroom in the export",
+          "rationale": "A monitor adjustment after the rendered signal path does not restore export headroom."
         },
         {
           "id": "c",
-          "text": "The EQ center must have moved automatically",
-          "rationale": "Hardware listening level does not automatically move the filter center."
+          "text": "Matching perceived loudness establishes that the peaks are clean",
+          "rationale": "Level matching helps compare tone. Inspect peaks separately to establish whether clipping remains."
         },
         {
           "id": "d",
@@ -1374,7 +1374,7 @@
     },
     {
       "id": "EQ-009",
-      "version": 1,
+      "version": 2,
       "objective": "EQ-03",
       "difficulty": 3,
       "cognitive": "analyze",
@@ -1393,13 +1393,13 @@
         },
         {
           "id": "c",
-          "text": "The monitor knob position",
-          "rationale": "Monitor position does not establish a frequency-dependent change."
+          "text": "The new absolute 440 Hz level on its own",
+          "rationale": "Uniform gain reduces this level as well. The target’s level relative to a reference component distinguishes a selective change."
         },
         {
           "id": "d",
-          "text": "The project filename",
-          "rationale": "A label contains no acoustic evidence of repair."
+          "text": "The processed file’s integrated loudness",
+          "rationale": "Integrated loudness can confirm an overall level change. It does not isolate the relationship between these two components."
         }
       ],
       "answer": [
@@ -1507,7 +1507,7 @@
     },
     {
       "id": "EQ-012",
-      "version": 1,
+      "version": 2,
       "objective": "EQ-04",
       "difficulty": 3,
       "cognitive": "analyze",
@@ -1516,8 +1516,8 @@
       "options": [
         {
           "id": "a",
-          "text": "Raise every fader equally",
-          "rationale": "This leaves relative balance unchanged and can consume headroom."
+          "text": "Lower the master level while keeping both parts unchanged",
+          "rationale": "This can improve headroom, but it preserves the relative timing, register and balance responsible for the masking."
         },
         {
           "id": "b",
@@ -1526,13 +1526,13 @@
         },
         {
           "id": "c",
-          "text": "Add the same low-pass to both sources",
-          "rationale": "Identical filtering is not a diagnosis and can remove useful detail from both."
+          "text": "Lower the stab by 3 dB while leaving the competing pad unchanged",
+          "rationale": "This makes the already obscured source quieter relative to the pad. It does not test reducing the competing overlap."
         },
         {
           "id": "d",
-          "text": "Rename the source Clear",
-          "rationale": "A label does not alter the signal or arrangement."
+          "text": "Shorten the stab so it stays inside the same overlap window",
+          "rationale": "The remaining stab still coincides with the pad. Move or shorten the competing material to test overlap directly."
         }
       ],
       "answer": [
