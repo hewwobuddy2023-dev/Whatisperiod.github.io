@@ -1,0 +1,110 @@
+{
+  "file": "Project_2.wav",
+  "sha256": "cb2ffdda2607602ac882e7c6b1df522a1a9d7e77d81952da857c665845da44ee",
+  "duration_s": 56.55,
+  "sr": 44100,
+  "channels": 2,
+  "subtype": "PCM_16",
+  "sample_peak_dbfs": -0.26373461229724154,
+  "rms_dbfs": -17.105505651751354,
+  "crest_db": 16.841771039454112,
+  "clipped_samples": 0,
+  "correlation_lr": 0.9773078920812107,
+  "mono_welch_power_percent": {
+    "0-30": 0.17886335351043364,
+    "30-60": 79.98241160568026,
+    "60-120": 6.004595608183309,
+    "120-250": 6.304688479014474,
+    "250-500": 2.4421508445451887,
+    "500-2000": 2.261793941177195,
+    "2000-5000": 2.019535287929792,
+    "5000-22051": 0.805960879959389
+  },
+  "bpm_user_supplied": 100.0,
+  "warnings": [
+    "Peak is sample peak not true peak.",
+    "Mono Welch spectral power is not loudness or an isolated stem.",
+    "Bass and upper spectral peaks are hypotheses, not a MIDI transcription."
+  ],
+  "integrated_lufs": -16.90891918940814,
+  "initial_upper_peaks": [
+    {
+      "hz": 524.87,
+      "FL_note_candidate": "C6"
+    },
+    {
+      "hz": 624.46,
+      "FL_note_candidate": "D#6"
+    },
+    {
+      "hz": 185.72,
+      "FL_note_candidate": "F#4"
+    },
+    {
+      "hz": 519.49,
+      "FL_note_candidate": "C6"
+    },
+    {
+      "hz": 619.08,
+      "FL_note_candidate": "D#6"
+    },
+    {
+      "hz": 279.93,
+      "FL_note_candidate": "C#5"
+    },
+    {
+      "hz": 740.2,
+      "FL_note_candidate": "F#6"
+    },
+    {
+      "hz": 551.79,
+      "FL_note_candidate": "C#6"
+    },
+    {
+      "hz": 368.76,
+      "FL_note_candidate": "F#5"
+    },
+    {
+      "hz": 831.72,
+      "FL_note_candidate": "G#6"
+    },
+    {
+      "hz": 231.48,
+      "FL_note_candidate": "A#4"
+    },
+    {
+      "hz": 462.96,
+      "FL_note_candidate": "A#5"
+    },
+    {
+      "hz": 826.34,
+      "FL_note_candidate": "G#6"
+    },
+    {
+      "hz": 559.86,
+      "FL_note_candidate": "C#6"
+    },
+    {
+      "hz": 705.21,
+      "FL_note_candidate": "F6"
+    },
+    {
+      "hz": 939.39,
+      "FL_note_candidate": "A#6"
+    },
+    {
+      "hz": 312.23,
+      "FL_note_candidate": "D#5"
+    },
+    {
+      "hz": 925.93,
+      "FL_note_candidate": "A#6"
+    }
+  ],
+  "dominant_bass_notes": {
+    "F#2": 33,
+    "D#2": 33,
+    "F2": 16,
+    "G#2": 16
+  }
+}

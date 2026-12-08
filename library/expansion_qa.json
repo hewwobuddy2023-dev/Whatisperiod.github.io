@@ -1,0 +1,7 @@
+{
+  "files": 84,
+  "unique_hashes": 84,
+  "failed": [],
+  "near_duplicate_pairs": [],
+  "method": "36 log-spaced spectral bands + 16 normalized temporal RMS values; heuristic, not a perceptual test"
+}

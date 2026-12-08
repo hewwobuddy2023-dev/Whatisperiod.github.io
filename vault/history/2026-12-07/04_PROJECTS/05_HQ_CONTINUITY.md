@@ -1,0 +1,4 @@
+> HISTORICAL — superseded where inconsistent with current decisions.
+
+# HQ operations and previous history
+Keep one durable HQ with all evidence and decision history; specialist chats carry distinct assignments only when asked; no assumption of automatic cross-chat access or unattended work. Prior core archive includes six project records, original historical MIDI/FLP, Gemini handoffs, specialist prompts, raw analysis and validation. It is nested unchanged. Current archive adds post-migration work, prioritizes latest instructions. Use source files rather than regenerating prior tasks. Preserve files in Library or download companions; prior Library duplicate-safe names documented. Branding/vocal history remains inactive. No unrelated account repositories treated as music project. This archival task itself authorizes no music or software changes.
