@@ -1,3 +1,4 @@
+import {mountMix} from './mix-tool.mjs';
 import {mountArrangement} from './arrangement-tool.mjs';
 import {mountEnvelope} from './envelope.mjs';
 const files = new Map([
@@ -93,5 +94,6 @@ export async function mountStudy(lecture, id) {
   }
   if (id === '24' || id === '31') mountEnvelope(body);
   if (id === '36' || id === '38') mountArrangement(body);
+  if (id === '40') mountMix(body);
   renderQuestions(body, study.questions);
 }

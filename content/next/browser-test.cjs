@@ -34,6 +34,18 @@ const {chromium} = require('playwright');
       await summary.waitFor();
       await summary.click();
       assert(await page.locator('.applied-study fieldset').count() > 0,id);
+      if (id === '40') {
+        const study = page.locator('.applied-study');
+        await study.getByRole('button',{name:'Measure mix'}).click();
+        assert.match(await study.getByText(/^Peak /).innerText(),/Revise: Leave at least/);
+        await study.getByLabel('Bass insert trim (dB)').fill('-6');
+        await study.getByLabel('Lead insert trim (dB)').fill('-6');
+        await study.getByRole('button',{name:'Measure mix'}).click();
+        assert.doesNotMatch(await study.getByText(/^Peak /).innerText(),/Revise/);
+        await study.getByRole('button',{name:'Play mix quietly'}).click();
+        await study.getByText('Playing at reduced monitor level.',{exact:false}).waitFor();
+        await study.getByRole('button',{name:'Stop mix'}).click();
+      }
       if (id === '36') {
         const study = page.locator('.applied-study');
         await study.getByRole('button',{name:'Check arrangement'}).click();
@@ -49,6 +61,6 @@ const {chromium} = require('playwright');
     }
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     assert.deepEqual(errors,[]);
-    console.log('Canonical reader: prerequisite lock, eight existing routes, responsive rendering, answer feedback and bass note controls passed.');
+    console.log('Canonical reader: prerequisite lock, eight existing routes, responsive rendering, answer feedback plus bass, arrangement and mixing controls passed.');
   } finally { await browser.close(); }
 })().catch(error => { console.error(error); process.exitCode=1; });
