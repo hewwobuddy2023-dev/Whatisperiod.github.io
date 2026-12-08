@@ -71,5 +71,27 @@ t('lab receipt merge is union by timestamp, capped at 20',()=>{
   const a=Array.from({length:15},(_,i)=>({...mkReceipt('eq',6),at:i})),b=Array.from({length:15},(_,i)=>({...mkReceipt('eq',6),at:i+10}));
   const m=st.mergeReceipts(a,b);eq(m.length,20);eq(m[m.length-1].at,24);eq(new Set(m.map(r=>r.at)).size,20);});
 
+console.log('# pilot (content/pilot + app/pilot)');
+const pil=JSON.parse(fs.readFileSync(path.join(root,'content/pilot/lessons.json'),'utf8')).lessons;
+const pq=JSON.parse(fs.readFileSync(path.join(root,'app/pilot/questions.json'),'utf8'));
+const P=require(path.join(root,'app/pilot/pilot.js')).logic, NL=require(path.join(root,'app/pilot/nav-lab.js'));
+t('pilot lessons map to existing legacy ids and have valid objectives',()=>{pil.forEach(l=>{l.legacyMappings.forEach(id=>ok(cur.some(c=>c.id===id),l.id+' legacy '+id));ok(l.objectives.length>=2&&l.objectives.length<=5);});});
+t('pilot questions: unique ids, 4 options each with rationale, answer exists, objective belongs to lesson, answers spread',()=>{
+  eq(new Set(pq.map(q=>q.id)).size,pq.length);const dist={};
+  pq.forEach(q=>{eq(q.options.length,4,q.id);q.options.forEach(o=>ok((o.rationale||'').length>=10,q.id+' rationale'));ok(q.options.some(o=>o.id===q.answer[0]),q.id);
+    const l=pil.find(x=>x.id===q.lesson);ok(l&&l.objectives.some(o=>o.id===q.objective),q.id+' objective');dist[q.answer[0]]=(dist[q.answer[0]]||0)+1;});
+  ok(Math.max(...Object.values(dist))/pq.length<=.4,'answer position bias '+JSON.stringify(dist));});
+t('seeded shuffle is deterministic and a permutation',()=>{const a=[1,2,3,4,5,6];eq(P.seededShuffle(a,5),P.seededShuffle(a,5));eq(P.seededShuffle(a,5).slice().sort(),a);ok(JSON.stringify(P.seededShuffle(a,5))!==JSON.stringify(P.seededShuffle(a,6)));});
+t('pilot strict progression: lesson 2 needs quiz 100% + practical receipt + note',()=>{
+  const S=P.fresh(),ls=pil;ok(P.unlocked(0,ls,S,pq,{}));ok(!P.unlocked(1,ls,S,pq,{}));
+  S.quiz[ls[0].id]={passedAt:1};S.notes[ls[0].id]='x'.repeat(25);ok(!P.unlocked(1,ls,S,pq,{}),'no practical');
+  S.receipts.nav=[{schema:2,id:'nav',passed:true,checks:[{ok:true}]}];ok(P.unlocked(1,ls,S,pq,{}));
+  S.receipts.nav=[{schema:2,id:'nav',passed:true,checks:[{ok:true},{ok:false}]}];ok(!P.unlocked(1,ls,S,pq,{}),'failed check');
+  S.receipts.nav=[{schema:2,id:'nav',passed:true,checks:[{ok:true}]}];S.notes[ls[0].id]='short';ok(!P.unlocked(1,ls,S,pq,{}),'short note');});
+t('pilot lab receipts: roll/eq read from legacy store only with full check counts',()=>{
+  const S=P.fresh(),l=pil.find(x=>x.activity==='eq');ok(!P.labPassed(l,S,{}));
+  const rc=n=>({schema:1,id:'eq',passed:true,checks:Array.from({length:n},()=>({ok:true}))});ok(!P.labPassed(l,S,{eq:[rc(5)]}));ok(P.labPassed(l,S,{eq:[rc(6)]}));});
+t('nav lab grader: default fails, valid solution passes (see app/pilot/nav-lab.test.js for 10 cases)',()=>{const s=NL.createSession();ok(!NL.grade(s).passed);});
+
 console.log('\n'+pass+' passed, '+fail+' failed');
 if(fail){console.log('Failed: '+failures.join('; '));process.exit(1);}
