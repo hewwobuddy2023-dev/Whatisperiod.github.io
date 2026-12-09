@@ -1,3 +1,7 @@
+# Current Project2 — December 9 update
+See [current production plan](PRODUCTION_PLAN_2026-12-09.md) and [current state](../../CURRENT_STATE.md). Latest 75.45s WAV and actual FLP supplied and analyzed; older 56.55s audit below historical. 100 BPM, actual opening F# major and D# minor, full pitch set compatible with A# minor but tonic uncertain. No 76 BPM/F minor approval. First drums protected. Current project remains unedited.
+
+## Historical audit
 # Project 2 — analysis and proposed development
 Source: Project_2.wav (user-provided, unreleased; private copy only). Source SHA-256 cb2ffdda2607602ac882e7c6b1df522a1a9d7e77d81952da857c665845da44ee. BPM user confirmed 100; start time grid assumes t=0 downbeat. Full mix measurements are not stem isolation. FLP not supplied. Read summary.json and bars.csv in private analysis bundle for actual evidence; no exact note transcription of polyphonic synths asserted.
 

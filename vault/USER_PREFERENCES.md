@@ -6,3 +6,6 @@
 - User wants long-form beat with automation and significant first section development, not 56 seconds copied. Proposed tempo and key must be auditioned. Distinguish composition, engineering, and subjective taste. Record exact source filenames, analysis tool versions, tests and evidence.
 
 - Project 2 instrumental-only: alternating instrumental hooks and responses rather than sung vocals; optional nonverbal chopped textures. User prefers HQ to perform reference research and explain practical FL Studio execution. Academy currently not usable; defer repair.
+
+
+- 2026-12-09: User wants thorough community/producer research before sound decisions; avoid AI-like generic beats and misplaced musical elements. No quantity-as-quality. Exact actual plugin controls and real screenshots, reference analysis, private audition before approval. User wants all five workstreams prepared on phone, durable GitHub records. Preserve current melodic identity and original drums. Do not treat earlier unapproved second-section ideas as decisions.

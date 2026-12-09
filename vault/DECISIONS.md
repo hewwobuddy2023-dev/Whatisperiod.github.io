@@ -1,3 +1,6 @@
+# Active update — 2026-12-09
+- All five workstreams and deep research authorized; curated V3 separate from legacy, no original files changed. No final sound/harmony/tempo approval. Latest current source FLP and75.45s WAV replace prior baseline; first drum section protected. User owns melodies/arps/drum rhythms. Research source ledger and actual plugin images mandatory; distinguish verified measurements from interpretation. Persist safe docs and receipts; private project/media remain in private package. See current state. Historical decisions below remain unless superseded.
+
 # Active decisions — 2026-12-08
 - Project 2 supersedes earlier projects as the current production. User says 100 BPM, unfinished WAV and separate FLP in cloud storage. Extend first section substantially, approximately 2:00–2:30 or more, then a slowdown. At least 3 minutes total. Proposed 64 bars at 100 BPM = 153.6s; second 32 bars at proposed 76 BPM = 101.05s; total 4:14.65 before tail. Exact second tempo, key, bar count and creative choices are provisional until user confirms/listens.
 - User wants dark electronic Tainy-influenced production, significant automation, filtering, EQ, effects, chops and stutters. Wants new material and actual music development rather than looping the initial 56.55s.

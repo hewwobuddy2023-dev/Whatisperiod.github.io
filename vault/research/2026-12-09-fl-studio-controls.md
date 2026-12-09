@@ -1,0 +1,14 @@
+# FL Studio controls and V3 audit (2026-12-09)
+Actual saved project26.1.4.5589. Do not assume 26.2 plugins/license. Nine official PNGs in private package (rack,piano roll,playlist,mixer,3xOsc,EQ2,browser,sampler,automation) verified hashes; additional official figures inspected in browser but not downloaded. Screenshot version unpinned. Public links, no bytes.
+Base https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/
+- plugins/Fruity%20Parametric%20EQ%202.htm, img_plug/plugin_fx_FruityParametricEQ2.png: right-click numbered Band Token Type/Order/Key; High pass, Peaking, Band stop etc. FREQ, BW; faders/vertical motion for gain-enabled types. Order2=12dB/oct nominal, default BW as test; offline Q not native BW conversion.
+- plugins/Fruity%20Limiter.htm, img_plug/fruity_limiter_comp.png: COMP THRES,KNEE,RATIO,ATT,REL,SUSTAIN,SIDECHAIN; route kick to sub sidechain, choose actual source. Check limiter stage. 
+- plugins/Fruity%20Blood%20Overdrive.htm, img_plug/Fruity_blood_overdrive.png: Pre Band amount, Color filter cutoff, Pre Amp drive, Post Gain compensation; x100 not needed. 
+- plugins/Fruity%20Reeverb%202.htm, img_plug/reeverb2.png: DRY0/WET100 on dedicated send, L.CUT/H.CUT/DEC, automate send.
+- plugins/Fruity%20Delay%202.htm, img_plug/delay2.png: TIME right-click Set; 1/4=4:00, dotted1/8=3:00. 100 BPM600/450ms,76 BPM789/592ms. Feedback VOL and CUT; dry zero on send.
+- plugins/Kepler.htm, img_plug/Kepler.png: saw/pulse toggles, Sub Volume, VCF/ADSR, Chorus I/II; no invented oscillator level controls.
+- plugins/FLEX.htm, img_plug/FLEX.png: actual patch-specific macros, don't invent pitch-envelope or presets.
+- plugins/3x%20Osc.htm, img_plug/3xOsc.png: other oscillators' Mix Level zero for pure Osc1, verify tuning; not fictitious osc1 100% knob.
+- plugins/Wave%20Candy.htm: spectrum, oscilloscope, vectorscope, meter; no verified integrated LUFS readout.
+- channelrack.htm, pianoroll.htm, playlist.htm, mixer.htm, browser.htm, chansettings_sampler.htm, chansettings_misc.htm, chansettings_ins.htm, playlist_automationclip.htm: official layout and operations; C5=MIDI60, 1/4 Beat snap sixteenths in4/4. A#2=58.27Hz, F2=43.65, F#2=46.25. Finite WAV cannot sustain merely by increasing envelope release. Select time range then right-click automatable control Create automation clip; exact tempo copied normalized value, test song start and reload.
+V3 full spec lacks citations/search receipt. Reject wrong octave, forced A#minor→Fm/76 at48s, fixed 2800Hz lane or pitch notches, arbitrary -6dBFS mix rules, forced saturation/mono width, mandatory six plugins master, zero limiter timing, forcing -8 LUFS, truepeak inference from sample ceiling, randomizing timing and blanket stretch. No new drum rhythms, no mandatory purchases, no replacing actual melody. Prior claimed credits not independently proven.
