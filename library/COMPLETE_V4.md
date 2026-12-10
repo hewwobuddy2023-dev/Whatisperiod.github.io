@@ -1,0 +1,12 @@
+# Perreo Complete V4 — 2026-12-09
+User is now on PC and explicitly wants one complete organized library with distinct names on the actual WAV files, not the limited V3 palette. New additive root Perreo_Complete_V4. No change to original sample paths, existing FLP, audio bytes, or musical approval.
+Main library: 635 production WAVs (551 legacy plus all 84 Expansion 02), 21 archived historical/reference WAVs outside Sounds, curated 72 marked in index without duplicate copies. Three optional multisample archives: 1,620 additional WAVs (540 each), 360 rewritten SFZ mappings (120 each), all 1,840 original generated WAV hashes match source. Total 2,276 WAVs with case-insensitively unique filenames, four ZIP CRC checks and byte hash comparison passed. No new synthesis or professional sample acquisition in this packaging pass. Native FL playback and SFZ import not tested; verify Sampler roots manually.
+Extract main archive to C:\Music\Libraries or preferred new parent; add Perreo_Complete_V4\Sounds to FL Options > File settings > Browser extra search folders. Extract all optional archives to same parent, never overwrite/delete legacy Perreo_Instrument_Library or Perreo_Expansion_02. Main archive contains START_HERE.txt, SOUND_INDEX.csv (656 WAV rows including archive), full index and CURRENT_PROJECT_CHANNELS.csv. Existing project channels retain old labels and paths until manually renamed or safely relinked in a project copy. Example 022_Wide_Reese_Nocturnal_C3_MIDI36.wav (MIDI36 is pitch, not catalog number). Use descriptive file names, verify root C3/C5 as appropriate. No scripts required. Legacy source redistribution rights unresolved; private user downloads only.
+## Private artifact receipts
+| File | Bytes | SHA256 |
+|---|---:|---|
+| Perreo_V4_All_Sounds.zip |180826185|7596dd5ce31e6784a7d59796b1ad3d763c9bde184e7d86f8ceae3ff5f1eb3d28|
+| Perreo_V4_Multisamples_1.zip |210379357|c8799d9afa01ceffd5ab406fa6808f517a3a98baeb87f0ec12e1d9bb0c121260|
+| Perreo_V4_Multisamples_2.zip |211800990|2a71f7dac159a2e3cf73452e5552c77cb4b2fbbe6098a56fb0c6221772c2000e|
+| Perreo_V4_Multisamples_3.zip |211839702|b1f4c4b73fc3aa163adbf8620034c265e1befaca017709903afb475fc15dce4d|
+Actual private audio archives not committed. Save downloaded copies. Three optional packages split due to artifact delivery limits.

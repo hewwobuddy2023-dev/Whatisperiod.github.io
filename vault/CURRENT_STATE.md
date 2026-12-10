@@ -1,3 +1,6 @@
+# Latest update — Complete V4 library
+User now on PC. Full named library prepared; see [V4 receipt and installation](../library/COMPLETE_V4.md). No change to Project 2 arrangement, original FLP or artistic approvals. Prior phone-only constraint no longer applies.
+
 # Latest additive checkpoint — six workstreams Dec 9
 Read [six-workstream journal](journals/2026-12-09-six-workstreams.md) first alongside prior current state. All six prepared to extent feasible: native instrument source shortlist (actual new sound acquisition/listening pending), 17 plugin guide, 450 full-track windows, 12/12 critique addon tests, validated 27-insert routing plan (not FLP), Academy review and 26 draft objective contracts. Package MusicHQ_Execution.zip, separate from previous overhaul. Current project/creative choices unchanged.
 

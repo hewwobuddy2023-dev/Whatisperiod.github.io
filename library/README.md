@@ -1,3 +1,6 @@
+# Current library — Complete V4
+See [Complete V4](COMPLETE_V4.md). New descriptive filenames, all 635 production sounds, optional 1620 extra multisamples, immutable legacy roots. Use V4 for new projects, not automatic legacy relinking.
+
 # Current palette update — 2026-12-09
 See [CURATION_V3.md](CURATION_V3.md) for 72 sound curated private sibling folder, tested inventory and limitations. Existing original and expansion preserved. No new professional pack acquisition or subjective acceptance yet.
 
