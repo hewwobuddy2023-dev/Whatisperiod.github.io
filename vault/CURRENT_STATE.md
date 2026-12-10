@@ -1,3 +1,6 @@
+# Latest checkpoint — complete slowdown stems
+User confirmed short tempo automation works. Full 32-bar candidate rendered, eight aligned stems, four combined editable MIDI files; no change to user's local project. See [slowdown delivery](journals/2026-12-09-complete-slowdown-stems.md). Audition and native verification pending.
+
 # Latest checkpoint — recovery and slowdown
 User on new PC reports wrong sample resolution; separate original FLP recovery and 32-bar 76 BPM F minor candidate prepared, not yet native-tested or approved. See [recovery journal](journals/2026-12-09-project2-recovery-slowdown.md). Preserve current local edits.
 
