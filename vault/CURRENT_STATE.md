@@ -1,3 +1,6 @@
+# Latest checkpoint — recovery and slowdown
+User on new PC reports wrong sample resolution; separate original FLP recovery and 32-bar 76 BPM F minor candidate prepared, not yet native-tested or approved. See [recovery journal](journals/2026-12-09-project2-recovery-slowdown.md). Preserve current local edits.
+
 # Latest update — Complete V4 library
 User now on PC. Full named library prepared; see [V4 receipt and installation](../library/COMPLETE_V4.md). No change to Project 2 arrangement, original FLP or artistic approvals. Prior phone-only constraint no longer applies.
 
