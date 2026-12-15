@@ -1,3 +1,6 @@
+# Next research method — note case laboratory
+User requests note-by-note case studies and a plan to turn Astra's audio capabilities into better compositions after the rejected lead. Read [NOTE_CASE_LAB](research/2026-12-15-astra/NOTE_CASE_LAB.md) before new production. The plan is authorized for preparation, not a new creative approval. Calibrate listening, map actual note/pocket relationships, diagnose lead with fixed controls, preserve the liked arp and existing backing. No new full arrangement before user audition.
+
 # Latest audition feedback — 2026-12-15
 Astra A/B/C delivery rejected overall; user likes the arpeggio but reports lead offbeat and out of turn. Exact favored variant not specified. Preserve liked arp, isolate offending lead before further composition; no new arrangement approval. See [audition feedback](journals/2026-12-15-project4-audition-feedback.md).
 
