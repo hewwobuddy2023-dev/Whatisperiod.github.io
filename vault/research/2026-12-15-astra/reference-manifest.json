@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-15",
+  "source": "21 MP3 entries in songs(6).zip excluding AppleDouble metadata; one additional MACACOA 2000 from reference handoff",
+  "total_bytes": 171568776,
+  "verification": "Original bytes extracted; ffprobe duration succeeded for 22/22; source SHA256 computed; private Drive listing confirms all 22 matching byte sizes; remote hashes not independently read back. CJ is an excerpt; other titles do not guarantee completeness or official provenance.",
+  "tracks": [
+    {
+      "index": 1,
+      "title": "SE PUSO FEO",
+      "bytes": 8513828,
+      "seconds": 212.85,
+      "sha256": "90b9962ddfbbe59ed9edf9349bc9e6e3e2ccecd1025c2a455d3042fa9ea0ec4a"
+    },
+    {
+      "index": 2,
+      "title": "GATITAS SANDUNGUERAS VOL.1",
+      "bytes": 5278824,
+      "seconds": 131.97,
+      "sha256": "813833ce39727aafc6ef3d0d93f938e04830ea12659b63cd8379ea4f5181cef1"
+    },
+    {
+      "index": 3,
+      "title": "OLD NAVY",
+      "bytes": 6806465,
+      "seconds": 170.16,
+      "sha256": "e7ce289605e32e94a937386050b4e1988dafc6206265a13eeb372b255d9608c7"
+    },
+    {
+      "index": 4,
+      "title": "1XXX RAXONES",
+      "bytes": 7929730,
+      "seconds": 198.24,
+      "sha256": "95b230f72600682b96bc264627d6eb6b991dbb84bd23d8a5e1c5282a44987d32"
+    },
+    {
+      "index": 5,
+      "title": "Ritmo De Medallo",
+      "bytes": 7905697,
+      "seconds": 197.64,
+      "sha256": "05635761e07d3e2f07ebf6e490fd8b107192ffcec939e170b226607a0bf196e5"
+    },
+    {
+      "index": 6,
+      "title": "KLKHAY",
+      "bytes": 5545273,
+      "seconds": 138.63,
+      "sha256": "275d42a2f76a4215a2676a954e01df4836c63afde734be1a761c6c5bea27df05"
+    },
+    {
+      "index": 7,
+      "title": "PPCP",
+      "bytes": 6442840,
+      "seconds": 161.07,
+      "sha256": "a1227617539c1306abb6f6159dc29fc813420fcc30c985841f7283f47f698246"
+    },
+    {
+      "index": 8,
+      "title": "Castigo",
+      "bytes": 7093812,
+      "seconds": 177.35,
+      "sha256": "9ece6082cfc8b55dc6bf5db00fc49a7237049ae444a198e258d82a489fac6e36"
+    },
+    {
+      "index": 9,
+      "title": "FUMETEO",
+      "bytes": 5648718,
+      "seconds": 141.22,
+      "sha256": "4f1d259bcd17a352a0dac993d232a4618bb17ed8f4a7598c8aba9c065e33c8ed"
+    },
+    {
+      "index": 10,
+      "title": "CJ excerpt",
+      "bytes": 605717,
+      "seconds": 37.83,
+      "sha256": "51de4cb18c0eb4dd3fe95b7053663a836d86041280ef4e891226174d3b21bd90"
+    },
+    {
+      "index": 11,
+      "title": "FANTASMA AVC instrumental",
+      "bytes": 11407151,
+      "seconds": 285.18,
+      "sha256": "f2de168ccbc4fc4d0aca97a0559f955e36e657b181711204fdfda0f1e9a34cb1"
+    },
+    {
+      "index": 12,
+      "title": "COLMILLO instrumental",
+      "bytes": 10420767,
+      "seconds": 260.52,
+      "sha256": "380e8ac4ca5ca8d8cb8d10a1ae483774e8897a607dc856c970d7584a160de925"
+    },
+    {
+      "index": 13,
+      "title": "CHORRITO PA LAS ANIMAS",
+      "bytes": 9039412,
+      "seconds": 225.99,
+      "sha256": "3ff25b85f271c3725387c5bf6c815edaaa50ba8e363938a8c5ac1f690838f475"
+    },
+    {
+      "index": 14,
+      "title": "PASIEMPRE instrumental",
+      "bytes": 14235689,
+      "seconds": 355.89,
+      "sha256": "31ee1155733b6e2086b2be69fe7bcd3e5b23d65a246f6e841c94edf8aff65650"
+    },
+    {
+      "index": 15,
+      "title": "HYPNOTIXX",
+      "bytes": 7878530,
+      "seconds": 196.96,
+      "sha256": "493e93410ba96d78acd2f09a791e11d8bdb60eefdbbec5795330fe6a16dfab7f"
+    },
+    {
+      "index": 16,
+      "title": "MONI",
+      "bytes": 5922481,
+      "seconds": 148.06,
+      "sha256": "1c9a69c634e0b063e8239ba06f3f287dcbcc5f1fcc5b8c67ee5a5b00ecc2f400"
+    },
+    {
+      "index": 17,
+      "title": "XQ Te Pones Así",
+      "bytes": 8377991,
+      "seconds": 209.45,
+      "sha256": "e8c31d7e32c5ce86008fdb25ad3438f65f6e760ace874713bf373d9540a947ee"
+    },
+    {
+      "index": 18,
+      "title": "MOJABI GHOST instrumental",
+      "bytes": 9289142,
+      "seconds": 232.23,
+      "sha256": "2230889142bdeb51af5c6538d57275bf41550d2c1379c74a25e4d300c7bb2fbf"
+    },
+    {
+      "index": 19,
+      "title": "ESTOY PUTIAO",
+      "bytes": 8926563,
+      "seconds": 223.16,
+      "sha256": "ed7a850ca29aa2f5d07c088b6c0dd2bdd7da0072fe33f275843b90d9652dcd1c"
+    },
+    {
+      "index": 20,
+      "title": "PARADIXE",
+      "bytes": 13708016,
+      "seconds": 342.7,
+      "sha256": "23c369fc125e53537b1cbc31e44b2aa38aeec2b75c5c7674bd57f47a299bb359"
+    },
+    {
+      "index": 21,
+      "title": "Alakran",
+      "bytes": 3632065,
+      "seconds": 90.8,
+      "sha256": "4146671714b29f55d628aa01a7f8ea3ad05986f6465e12db7c06628f492f0773"
+    },
+    {
+      "index": 22,
+      "title": "MACACOA 2000",
+      "bytes": 6960065,
+      "seconds": 174,
+      "sha256": "d24f2daafc262c12984c97bb64f07428d2c1efdf6ec7c1b42731f7e0d0d7d55f"
+    }
+  ]
+}

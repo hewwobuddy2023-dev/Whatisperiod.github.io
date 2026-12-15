@@ -1,3 +1,6 @@
+# Active update — 2026-12-15
+User explicitly started new Project 4, changed key to A minor, liked F/D/A/G bass roots, rejected classical/static chords, 037 sound and overcomplicated melody/bass suggestions. Wants faster connected arp, counterline and melodic notes closely related to existing chords/bass. Project2 second half rejected. User requests all music reference media and prior research centralized and a single Work/Astra prompt. Actual public repository media restriction retained; private Drive upload + public safe index chosen to avoid public redistribution. Native audiovisual capability is user-reported and must be verified in selected session. No new approved composition. See research/2026-12-15-astra/START_HERE.md.
+
 # Active update — 2026-12-09
 - All five workstreams and deep research authorized; curated V3 separate from legacy, no original files changed. No final sound/harmony/tempo approval. Latest current source FLP and75.45s WAV replace prior baseline; first drum section protected. User owns melodies/arps/drum rhythms. Research source ledger and actual plugin images mandatory; distinguish verified measurements from interpretation. Persist safe docs and receipts; private project/media remain in private package. See current state. Historical decisions below remain unless superseded.
 

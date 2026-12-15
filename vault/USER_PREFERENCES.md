@@ -1,3 +1,6 @@
+# 2026-12-15 current preferences
+Project 4 A minor; user likes actual intro bass roots, wants structured chorus bass subdivisions, connected arpeggios, strong hook and supportive countermelody close to chord/bass notes. Avoid classical block-chord aesthetics, extreme staccato, unstructured octave jumps, 037 for this project, and forcing new drums. Native listening plus measured evidence before full arrangement. Older ratings remain historical, not new approvals.
+
 # Producer preferences
 - Precise, evidence-driven, no superficial agreement or generic production advice. Teach theory from first principles then practical options, exact piano-roll note, timing, length, octave and velocity when applicable. FL Studio C5=MIDI60. Explain how to make decisions independently.
 - Primary references: Tainy FANTASMA/AVC, MONSTRUO, COLMILLO; Rauw Alejandro MACACOA 2000; CJ, KLKHAY, PPCP, GATITAS SANDUNGUERAS, HYPNOTIXX, FUMETEO; Feid NORMAL, FERXXO 100, Si Te La Encuentras Por Ahí, CASTIGO, VACAXIONES, CHORRITO PA LAS ANIMAS, LUNA; Pantysito. Prior long tail in historical handoff. Dark/hypnotic electronic reggaeton/perreo, industrial texture, melodic contrast; no copy of another artist's exact melody or preset identity. No assumption about actual settings without source.
