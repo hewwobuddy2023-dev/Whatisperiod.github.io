@@ -1,3 +1,6 @@
+# Latest audition feedback — 2026-12-15
+Astra A/B/C delivery rejected overall; user likes the arpeggio but reports lead offbeat and out of turn. Exact favored variant not specified. Preserve liked arp, isolate offending lead before further composition; no new arrangement approval. See [audition feedback](journals/2026-12-15-project4-audition-feedback.md).
+
 # Active checkpoint — 2026-12-15: Project 4 / Astra
 Project 4 (A minor, 96 BPM, eight-bar MIDI) supersedes Project 2. Previous complete slowdown rejected. See [Astra sprint and storage receipt](research/2026-12-15-astra/START_HERE.md) and [reference manifest](research/2026-12-15-astra/reference-manifest.json). Existing drums and actual chord/bass MIDI protected; original hooks/countermelodies and connected arpeggios next. User requests native audio/video research; capability and media access must be tested, not assumed. 22 direct MP3s and 36 evidence files verified in private storage; four complete split original archives; V4 ZIP and master handoff upload incomplete. No Project 4 WAV/FLP verified. Earlier states below historical.
 
